@@ -1,0 +1,15 @@
+{
+  "id": "hn-50901056",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50901056",
+  "collected": "2026-12-15",
+  "category": "ride-sharing",
+  "problem": "Uber trips may appear to be arriving based on incorrect GPS spoofing, causing riders to waste time and face cancellation fees while raising safety concerns.",
+  "solutions": [
+    "Avoid canceling and instead leave the ride open to prevent the driver from accepting other trips",
+    "Verify the driver’s presence before proceeding (e.g., visually checking or messaging) rather than trusting the map position"
+  ],
+  "who": "Uber riders",
+  "idea": "Create a fraud-safety feature that flags inconsistent GPS patterns (e.g., spoofing) and prompts riders with alternative actions without charging cancellation fees when a suspected location spoof is detected.",
+  "pain_score": 15
+}

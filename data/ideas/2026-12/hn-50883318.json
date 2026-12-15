@@ -1,0 +1,16 @@
+{
+  "id": "hn-50883318",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50883318",
+  "collected": "2026-12-15",
+  "category": "developer tools",
+  "problem": "Developers are looking for faster, more efficient IDE/editor setups for navigating directories and reviewing code while also trying to avoid paywalled software.",
+  "solutions": [
+    "Use terminal-based coding workflows with a coding harness, opening an IDE/editor only for reading files or diffs.",
+    "Use JetBrains IDEs (e.g., IntelliJ/PhpStorm) and leverage their built-in tooling and Git/GitHub client for code review.",
+    "Use a diff-focused tool/workflow such as Hunk instead of manually coding, reducing time spent in an IDE."
+  ],
+  "who": "software developers and code reviewers",
+  "idea": "Create an open-source, diff-first code review IDE/workspace that optimizes navigation and review speed in the terminal while integrating seamlessly with popular Git workflows.",
+  "pain_score": 331
+}

@@ -1,0 +1,16 @@
+{
+  "id": "hn-50878976",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50878976",
+  "collected": "2026-12-15",
+  "category": "technology forecasting",
+  "problem": "People are uncertain how rapidly AI, security risks, platform changes, and software industry shifts will impact society and technology next year.",
+  "solutions": [
+    "Track industry and security indicators (breach trends, API/service closures, AI incident reports) throughout the year",
+    "Use scenario planning to prepare for multiple plausible AI-and-market outcomes rather than a single forecast",
+    "Create community-driven local initiatives that reduce reliance on harmful or monopolistic platforms"
+  ],
+  "who": "developers, tech workers, and non-technical stakeholders trying to anticipate next year's changes",
+  "idea": "A forecast-and-signal dashboard that turns ongoing real-world data (security breaches, platform policy changes, hiring/layoff trends, AI performance limits) into probabilistic 12-month scenarios.",
+  "pain_score": 47
+}

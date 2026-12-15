@@ -1,0 +1,16 @@
+{
+  "id": "hn-50869932",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50869932",
+  "collected": "2026-12-15",
+  "category": "cybersecurity",
+  "problem": "Parents are unsure how secure it is to let kids use old Android phones on a personal Google account, especially when the apps are ad-supported.",
+  "solutions": [
+    "Do not connect kids’ devices to the main Google account; create a separate account for them.",
+    "Confine the devices using separate network access (e.g., guest Wi‑Fi or a separate VLAN).",
+    "Harden outbound browsing with DNS filtering/blocklists (e.g., NextDNS) and reduce risky app behavior."
+  ],
+  "who": "parents and guardians using older devices for kids",
+  "idea": "Offer a managed “kid phone” setup service that automates separate accounts, network segmentation, and strict DNS/app-risk policies for ad-supported Android devices.",
+  "pain_score": 176
+}

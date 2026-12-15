@@ -1,0 +1,16 @@
+{
+  "id": "hn-50876124",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50876124",
+  "collected": "2026-12-15",
+  "category": "podcasting",
+  "problem": "Listeners want recommendations for the best podcasts of 2026 that match their interests.",
+  "solutions": [
+    "Check Apple Podcasts or your usual podcast app and leave positive reviews for shows you like to help them grow.",
+    "Explore high-quality niche podcasts by following episode-specific recommendations, such as tech and security deep dives.",
+    "Look for well-narrated specialty series and newer discoveries in areas like history, computing, and clean energy."
+  ],
+  "who": "podcast listeners",
+  "idea": "A personalized podcast discovery service that ranks and recommends shows for the current year based on your listening history and topic preferences.",
+  "pain_score": 1503
+}

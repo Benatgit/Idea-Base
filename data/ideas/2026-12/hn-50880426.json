@@ -1,0 +1,16 @@
+{
+  "id": "hn-50880426",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50880426",
+  "collected": "2026-12-15",
+  "category": "accessibility",
+  "problem": "A developer’s crushed index finger makes typing difficult for months, disrupting their ability to work effectively.",
+  "solutions": [
+    "Build a single-hand plus voice computer harness with app-aware speech to text and terminal-to-shell transcription",
+    "Use voice commands to select text and prompt edits in the text editor",
+    "Rely on AI-assisted transcription and editing to reduce manual typing during recovery"
+  ],
+  "who": "developers or anyone with temporary hand injuries limiting typing",
+  "idea": "Create an app-aware voice productivity tool for Linux that enables one-handed navigation, terminal command generation, and text editing via natural speech.",
+  "pain_score": 2914
+}

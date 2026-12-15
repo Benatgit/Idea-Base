@@ -1,0 +1,16 @@
+{
+  "id": "hn-50890747",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50890747",
+  "collected": "2026-12-15",
+  "category": "mental health",
+  "problem": "A person experiences severe anxiety and mental health decline due to fear that AI will soon eliminate jobs and make their efforts feel pointless.",
+  "solutions": [
+    "Focus on building soft skills, system/architecture understanding, and domain knowledge while using AI as a tool rather than blindly trusting outputs.",
+    "Recognize the mental loop of uncertainty and try to live in day-to-day reality instead of forecasting a dead-end future.",
+    "Use a strategy of trying to apply AI to solve problems to find a personal niche where you remain valuable."
+  ],
+  "who": "tech workers and others worried about AI-driven job loss",
+  "idea": "An AI-job readiness and mental health coaching service that helps people map transferable skills, plan career pivots, and manage AI-related anxiety with structured support.",
+  "pain_score": 2132
+}

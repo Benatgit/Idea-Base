@@ -1,0 +1,16 @@
+{
+  "id": "hn-50854831",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50854831",
+  "collected": "2026-12-15",
+  "category": "education",
+  "problem": "People want concrete book or paper recommendations to learn AI in depth, including the mathematical details.",
+  "solutions": [
+    "Read Jeremy Howard’s Deep Learning for Coders first for a practical top-down path",
+    "Use Simon Prince’s Understanding Deep Learning for deeper theory (with free Jupyter notebooks)",
+    "Study open courses/resources like OpenAI Spinning Up and Stanford CS231n for structured learning"
+  ],
+  "who": "beginners and learners interested in AI and deep learning",
+  "idea": "A curated AI learning roadmap app that recommends the best math-heavy books/papers by topic and tracks progress with exercises.",
+  "pain_score": 688
+}

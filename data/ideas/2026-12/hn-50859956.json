@@ -1,0 +1,16 @@
+{
+  "id": "hn-50859956",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50859956",
+  "collected": "2026-12-15",
+  "category": "tools",
+  "problem": "People want Anthropic to offer a turnkey “software factory” subscription/tool to automate the engineering workflow, but it isn’t available and there’s uncertainty why it doesn’t exist.",
+  "solutions": [
+    "Use Anthropic’s existing tooling such as Claude Design, Artifacts, and Claude docs that enable deploying software",
+    "Build or contract a software factory system with human engineers and AI assistance rather than expecting full automation",
+    "Create a limited-scope factory product that manages token/cost constraints and proves reliability before scaling"
+  ],
+  "who": "enterprise and startup teams building AI-assisted software automation",
+  "idea": "A “Claude Software Factory” cloud/local platform that collaboratively turns specs into testable deployable artifacts with guardrails, cost controls, and workflow integrations for product managers, engineering managers, and engineers.",
+  "pain_score": 391
+}

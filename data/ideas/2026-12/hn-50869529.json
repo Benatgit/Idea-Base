@@ -1,0 +1,16 @@
+{
+  "id": "hn-50869529",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50869529",
+  "collected": "2026-12-15",
+  "category": "hiring",
+  "problem": "Job applicants often don't know the full interview and onboarding requirements until after applying, making it hard to judge effort, fit, and relevance.",
+  "solutions": [
+    "Publish the number and types of interview rounds (e.g., live coding, take-home, onboarding steps) upfront.",
+    "Clarify expectations and the job purpose beyond the written job description to reduce mismatch.",
+    "Use AI-appropriate assessments (e.g., architecture discussions and AI-assisted implementation) instead of stress-heavy live coding."
+  ],
+  "who": "job applicants and software engineers",
+  "idea": "Create a job-application information layer that displays verified interview steps, time estimates, and onboarding requirements before applicants apply.",
+  "pain_score": 57
+}

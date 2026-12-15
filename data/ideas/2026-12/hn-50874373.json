@@ -1,0 +1,16 @@
+{
+  "id": "hn-50874373",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50874373",
+  "collected": "2026-12-15",
+  "category": "evaluation",
+  "problem": "Developers need a reliable way to measure how many LLM tokens (and real cost/performance) their token-saving optimization tools actually save compared to running without the tool.",
+  "solutions": [
+    "Benchmark with and without the tool using established eval suites like SWE-Bench Pro to quantify savings and impact on quality.",
+    "Measure quality vs output tokens by plotting curves for output quality scaling, using long-horizon tasks and comparing at the same quality level.",
+    "Use tools like RTK to estimate token savings (e.g., via an rtk gain command) as a practical first approximation, while validating with full before/after runs when needed."
+  ],
+  "who": "LLM developers and researchers building token-saving optimization tools",
+  "idea": "Create an evaluation service that automatically runs standard coding benchmarks with and without a token-saving tool, reports true token/cost deltas alongside quality-vs-token curves, and flags when quality drops faster than vanilla prompting.",
+  "pain_score": 33
+}

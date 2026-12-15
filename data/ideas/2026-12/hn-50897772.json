@@ -1,0 +1,16 @@
+{
+  "id": "hn-50897772",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50897772",
+  "collected": "2026-12-15",
+  "category": "terminology",
+  "problem": "People are confused about terminology because the word “agent” is now commonly associated with AI, making older uses of “agent” for small background software unclear.",
+  "solutions": [
+    "Use the existing term “agent” for the old meaning and accept it as an accurate definition.",
+    "Call them “daemons” or treat “agents” as a subcategory of daemons (e.g., like ssh-agent).",
+    "Coin a new term such as “slacker-engine” or use alternatives like “bot”/“auto-answer.”"
+  ],
+  "who": "developers and technical writers",
+  "idea": "A naming guide or style tool that suggests clear, non-confusing terminology for legacy automation/background programs versus AI agents.",
+  "pain_score": 26
+}

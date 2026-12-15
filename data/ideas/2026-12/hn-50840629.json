@@ -1,0 +1,16 @@
+{
+  "id": "hn-50840629",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50840629",
+  "collected": "2026-12-15",
+  "category": "sales",
+  "problem": "An offshoring/software services provider is struggling to find a way to get new clients beyond their current large client without sounding like generic “talent at a discount” outsourcing.",
+  "solutions": [
+    "Reframe the pitch to emphasize nuanced value and outcomes the current client receives rather than the commodity discount angle.",
+    "Develop a differentiation message that highlights specific benefits, processes, and why the offering uniquely fits the client’s needs.",
+    "Use existing client success as proof and positioning to target similar buyers with a tailored value proposition."
+  ],
+  "who": "software offshoring and services providers",
+  "idea": "A sales enablement platform that turns case-study results into differentiated messaging, positioning, and outreach scripts tailored to lookalike enterprises.",
+  "pain_score": 117
+}

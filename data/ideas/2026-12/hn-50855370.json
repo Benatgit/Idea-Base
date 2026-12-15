@@ -1,0 +1,16 @@
+{
+  "id": "hn-50855370",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50855370",
+  "collected": "2026-12-15",
+  "category": "payment processing",
+  "problem": "Stripe terminated a company’s Global Payouts account and has held a large balance for months with no clear appeal path, leaving them unable to access their own funds.",
+  "solutions": [
+    "Escalate through legal counsel to force release of funds and challenge the hold/termination.",
+    "Switch to a different payout provider with human support and clearer escalation paths.",
+    "Before moving money, verify whether the provider has real human oversight and direct contact for urgent account holds."
+  ],
+  "who": "online businesses and founders using Stripe Global Payouts/Connect for payouts",
+  "idea": "Offer a payout-provider escrow/guarantee service that supports rapid human review and transparent dispute handling when an account is terminated or funds are withheld.",
+  "pain_score": 114
+}

@@ -1,0 +1,16 @@
+{
+  "id": "hn-50879332",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50879332",
+  "collected": "2026-12-15",
+  "category": "productivity",
+  "problem": "AI engineers feel overwhelmed by mentally exhausting, fast-moving work and struggle to stay on top of everything without frequent resets.",
+  "solutions": [
+    "Journal only outcomes/high-level initiatives and then focus on measuring impact and instrumenting systems.",
+    "Stop following daily AI/news and only adopt new models/tools when the project actually needs it or is stuck.",
+    "Limit work to two active work streams at a time and use coding agents plus an info/planning tab to coordinate and focus."
+  ],
+  "who": "AI engineers and software builders using LLM coding tools",
+  "idea": "A personal workflow platform that automatically tracks project tasks, agent activities, decisions, and next actions, then produces a short weekly reset plan and impact metrics dashboard to reduce cognitive load.",
+  "pain_score": 41
+}

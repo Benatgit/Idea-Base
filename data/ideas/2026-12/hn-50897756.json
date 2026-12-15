@@ -1,0 +1,16 @@
+{
+  "id": "hn-50897756",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50897756",
+  "collected": "2026-12-15",
+  "category": "web hosting",
+  "problem": "A website owner is facing a large DreamHost renewal price increase and mediocre WordPress performance and is looking for a cheaper, mostly managed hosting alternative.",
+  "solutions": [
+    "Use Cloudflare (possibly with Wordpress import) for lower cost and better performance, noting that advanced plugin needs may change the outcome.",
+    "Run WordPress via Serverpilot on a cloud VM (e.g., Google Cloud) for a mostly set-and-forget setup.",
+    "Consider NearlyFreeSpeech for hosting as an alternative provider."
+  ],
+  "who": "website owners running multiple mostly self-managed websites with WordPress",
+  "idea": "Offer a managed WordPress hosting service that minimizes renewal price surprises and includes optimized caching/performance plus easy migration/import from common hosts.",
+  "pain_score": 19
+}

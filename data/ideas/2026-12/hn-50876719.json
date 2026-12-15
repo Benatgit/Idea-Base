@@ -1,0 +1,16 @@
+{
+  "id": "hn-50876719",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50876719",
+  "collected": "2026-12-15",
+  "category": "software engineering",
+  "problem": "People struggle to reliably use Claude to build and maintain complex software systems because outputs can be incorrect and teams struggle to ensure correctness at scale.",
+  "solutions": [
+    "Use strong software engineering practices like a single-source-of-truth documentation/ADRs and centralized standards to avoid architectural confusion",
+    "Add extensive automated tests and require AI-driven hooks/regression checks (including domain logic coverage and fixtures) to catch errors",
+    "Constrain the agent’s search space and rely on black-box comparison harnesses and benchmarks to detect bad changes early"
+  ],
+  "who": "developers and teams building complex software systems with AI coding assistants",
+  "idea": "An AI coding workflow tool that enforces SSOT/ADR adherence, automatically generates and runs domain-focused test suites with regression/benchmark harnesses, and provides real-time correctness gates for every AI change.",
+  "pain_score": 220
+}

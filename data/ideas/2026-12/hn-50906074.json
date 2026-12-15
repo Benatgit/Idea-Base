@@ -1,0 +1,16 @@
+{
+  "id": "hn-50906074",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50906074",
+  "collected": "2026-12-15",
+  "category": "career",
+  "problem": "A junior developer is concerned they are becoming less able to retain and learn real engineering skills because AI coding tools make them less hands-on and they feel disconnected from the underlying work.",
+  "solutions": [
+    "Do personal projects without AI to keep coding chops sharp and ensure learning comes from doing.",
+    "Stay involved in the loop by manually coding/building, reviewing, documenting, and understanding the code rather than only using AI outputs.",
+    "Find a mentor/leader and get honest feedback and guidance to learn the right skills intentionally."
+  ],
+  "who": "junior developers using AI coding tools",
+  "idea": "An AI-assisted learning platform that forces hands-on checkpoints (no-AI tasks, code comprehension quizzes, and guided deep-dives into underlying systems) to ensure users retain knowledge while building real projects.",
+  "pain_score": 700
+}

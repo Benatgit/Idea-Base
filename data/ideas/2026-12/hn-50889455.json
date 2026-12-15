@@ -1,0 +1,16 @@
+{
+  "id": "hn-50889455",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50889455",
+  "collected": "2026-12-15",
+  "category": "mobile automation",
+  "problem": "People find mobile phones too cumbersome for AI agents compared to laptops and want an agent-native phone OS that can automate tasks via configs across apps.",
+  "solutions": [
+    "Run an open-source agent locally on Android (e.g., Hermes Agent inside an app sandbox) without cloud or API keys.",
+    "Use mobile-friendly Linux-like environments or more editable config approaches on supported phones to enable OS-level automation.",
+    "Incorporate agent capabilities directly into existing Android/iOS rather than building a full custom OS."
+  ],
+  "who": "mobile phone users who rely on AI agents for productivity",
+  "idea": "An Android app that provides an offline, agent-native workflow OS layer with editable text config and cross-app task automation without requiring root.",
+  "pain_score": 25
+}

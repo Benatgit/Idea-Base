@@ -1,0 +1,16 @@
+{
+  "id": "hn-50903238",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50903238",
+  "collected": "2026-12-15",
+  "category": "hiring",
+  "problem": "How to redesign software developer interviews in the AI age so they still measure real day-to-day problem solving rather than generic LLM-generated answers.",
+  "solutions": [
+    "Document the team’s actual workflow and design interviews around where critical thinking happens, not code generation speed.",
+    "Use whiteboard or system-level exercises to assess fundamentals and reasoning about bottlenecks/abstractions rather than LeetCode-style tasks.",
+    "Shift evaluation toward soft skills and real collaboration by having candidates work with the team on tasks and discuss their decisions afterward."
+  ],
+  "who": "software engineering hiring managers and interviewers",
+  "idea": "A structured AI-resistant interview process that evaluates workflow reasoning, system design judgment, and collaboration through team-based task simulations and post-task reflection.",
+  "pain_score": 75
+}

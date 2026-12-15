@@ -1,0 +1,16 @@
+{
+  "id": "hn-50840177",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50840177",
+  "collected": "2026-12-15",
+  "category": "fundraising",
+  "problem": "A non-AI physical-world startup founder is worried that YC primarily focuses on AI companies and may not accept their type of startup.",
+  "solutions": [
+    "Apply if there is a plausible pathway to becoming a huge global company, regardless of whether the startup is AI-first.",
+    "Show conviction about the specific advantage of doing something differently than AI-centered competitors.",
+    "Highlight that AI may be used behind the scenes but isn’t required as the product’s core pitch."
+  ],
+  "who": "non-AI startup founders",
+  "idea": "A YC application coaching service that helps non-AI founders position their physical-world products effectively and craft pitches focused on differentiation and scalability (with optional AI-not-primary messaging).",
+  "pain_score": 454
+}

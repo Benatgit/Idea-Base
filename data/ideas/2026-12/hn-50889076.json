@@ -1,0 +1,16 @@
+{
+  "id": "hn-50889076",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50889076",
+  "collected": "2026-12-15",
+  "category": "home nas",
+  "problem": "People want affordable, reliable home NAS and file server setups for local and network backups but are wary of high device prices and want guidance on practical configurations.",
+  "solutions": [
+    "Buy an older used desktop/server and install Linux/FreeBSD with ZFS for storage and sharing.",
+    "Use NAS devices that allow installing your own OS (e.g., vendor hardware with OS freedom) and keep the system lean.",
+    "Rely on TrueNAS/Unraid setups with appropriate RAID/ZFS configurations and use cloud backups alongside local storage."
+  ],
+  "who": "home users and hobbyists setting up local network storage and backups",
+  "idea": "A guided home NAS setup service/tool that recommends budget-friendly hardware, OS (TrueNAS/ZFS/Unraid), and a step-by-step backup architecture based on user needs (drive count, network speed, and cloud provider).",
+  "pain_score": 78
+}
