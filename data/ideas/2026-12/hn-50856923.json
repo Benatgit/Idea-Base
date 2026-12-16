@@ -1,0 +1,16 @@
+{
+  "id": "hn-50856923",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50856923",
+  "collected": "2026-12-16",
+  "category": "accessibility",
+  "problem": "People want Dark Mode for Hacker News because the default light theme is difficult or undesirable to use, and it’s also tied to accessibility concerns on mobile and small touch targets.",
+  "solutions": [
+    "Implement native Dark Mode on HN itself (CSS/style change).",
+    "Use a browser extension like Dark Reader or a night-mode setting to auto-convert colors.",
+    "Apply custom user filters/rules (e.g., uBlock filter rules) to force dark theme styles."
+  ],
+  "who": "Hacker News users who prefer dark mode and/or need better mobile accessibility",
+  "idea": "Add an official HN dark theme toggle (plus improved mobile touch-target sizing and contrast) that respects system night mode and accessibility guidelines.",
+  "pain_score": 560
+}

@@ -1,0 +1,16 @@
+{
+  "id": "hn-50910683",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50910683",
+  "collected": "2026-12-16",
+  "category": "website performance",
+  "problem": "Users are experiencing noticeable lag and slower navigation on Hacker News, likely due to increased bot/scraper traffic and other performance issues.",
+  "solutions": [
+    "Log out to get faster page navigation (helps for reading even if commenting remains slow).",
+    "Investigate and mitigate the increased waves of bots/scrapers/crawlers impacting performance.",
+    "Update UI/navigation behavior if internal link handling changed (e.g., jump vs scroll)."
+  ],
+  "who": "Hacker News users",
+  "idea": "Add stronger bot/scraper detection and rate limiting plus performance monitoring, paired with a lightweight client-side fallback to keep browsing responsive during load spikes.",
+  "pain_score": 561
+}

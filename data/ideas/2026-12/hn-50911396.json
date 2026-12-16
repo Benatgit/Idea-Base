@@ -1,0 +1,16 @@
+{
+  "id": "hn-50911396",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50911396",
+  "collected": "2026-12-16",
+  "category": "climate",
+  "problem": "People want to know whether AI labs are working on solving climate change, despite concerns about AI’s environmental impact and the lack of a single end-to-end solution.",
+  "solutions": [
+    "Apply AI to weather forecasting, power grid design, battery/materials research, and energy-use optimization.",
+    "Focus on broader deployment of proven technologies (including decarbonization infrastructure) rather than relying on a single AI fix.",
+    "Reduce the environmental footprint of AI systems, since AI can worsen emissions via large data-center power demands."
+  ],
+  "who": "researchers and people following AI’s impact on climate",
+  "idea": "Build an AI-backed climate action platform that combines grid/energy optimization with carbon-aware computation and provides measurable decarbonization plans for cities and enterprises.",
+  "pain_score": 23
+}

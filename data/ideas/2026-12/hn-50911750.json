@@ -1,0 +1,16 @@
+{
+  "id": "hn-50911750",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50911750",
+  "collected": "2026-12-16",
+  "category": "hiring",
+  "problem": "People are unsure which industries or job roles are actually increasing hiring due to AI and where new employment opportunities will emerge.",
+  "solutions": [
+    "Look for hiring growth in security roles such as cybersecurity researchers focused on AI-enabled attacks.",
+    "Upskill toward security and defense to match the rise in vulnerabilities and attack volume.",
+    "Track market signals for AI-driven agent use and the resulting need for human defenders."
+  ],
+  "who": "job seekers and tech workers",
+  "idea": "A platform that monitors real-time hiring trends by role and industry related to AI (especially security and defense) and forecasts which skills are becoming more in demand.",
+  "pain_score": 19
+}

@@ -1,0 +1,16 @@
+{
+  "id": "hn-50922488",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50922488",
+  "collected": "2026-12-16",
+  "category": "employment",
+  "problem": "People feel conflicted and unsettled about AI advancements being celebrated, especially when they may displace artists and replace human creative work.",
+  "solutions": [
+    "Recognize that AI can create new mediums rather than only replacing artists' roles, similar to historical shifts like photography.",
+    "Avoid restricting technological change to save jobs while acknowledging that transitions can harm specific occupations.",
+    "Have a more nuanced discussion about which parts of the automation stack benefit or threaten different people."
+  ],
+  "who": "artists and creative professionals",
+  "idea": "Create an AI transition program and marketplace that funds and credits human artists for collaboration, licensing, and human-in-the-loop creative pipelines.",
+  "pain_score": 486
+}

@@ -1,0 +1,16 @@
+{
+  "id": "hn-50910593",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50910593",
+  "collected": "2026-12-16",
+  "category": "software",
+  "problem": "A LaTeX/online project editor called Prism was shut down with no export access, disrupting users' ability to open or export their existing projects.",
+  "solutions": [
+    "Switch to local LaTeX workflows (e.g., using Claude Code) and use online editors only for collaboration when needed.",
+    "Use alternative editors such as Murfy or other Overleaf-like tools.",
+    "Use or fork an open-source Prism-like project (e.g., a community replacement) that supports chat and model integration."
+  ],
+  "who": "Prism users relying on the online editor for LaTeX projects",
+  "idea": "Build a LaTeX project migration/export service that imports from Prism-compatible formats and reliably exports projects to common sources or local files, even after shutdown.",
+  "pain_score": 34
+}

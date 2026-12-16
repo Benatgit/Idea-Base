@@ -1,0 +1,15 @@
+{
+  "id": "hn-50926205",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50926205",
+  "collected": "2026-12-16",
+  "category": "ci-cd",
+  "problem": "Builds are failing with 429 rate-limit errors when pulling or using DockerHub/GitHub during CI.",
+  "solutions": [
+    "Verify CI runner/workflow configuration for the GitHub Actions setup.",
+    "Check whether DockerHub pulls are failing and switch to an alternate registry or retry with proper rate limiting."
+  ],
+  "who": "developers running automated builds with GitHub Actions and DockerHub",
+  "idea": "A CI diagnostic and auto-retry service that detects 429 rate-limit causes (runner misconfig vs registry throttling) and automatically retries or reroutes pulls to a cached mirror/alternative registry.",
+  "pain_score": 8
+}

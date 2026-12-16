@@ -1,0 +1,16 @@
+{
+  "id": "hn-50914832",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50914832",
+  "collected": "2026-12-16",
+  "category": "community management",
+  "problem": "People feel increasing tension and negativity in software development and open source communities as rapid AI-driven change makes work cultures feel harsher and less stable.",
+  "solutions": [
+    "Practice daily kindness to reduce personal and community hostility",
+    "Recognize that rapid, unpredictable change causes identity crises and mental strain, and respond with empathy",
+    "Slow or better manage AI-driven disruption so people can adapt"
+  ],
+  "who": "software developers and open source contributors",
+  "idea": "Create an AI-era community health program for tech teams and open source projects that includes moderation playbooks, toxicity mitigation, and structured adaptation support during rapid tooling/model changes.",
+  "pain_score": 326
+}

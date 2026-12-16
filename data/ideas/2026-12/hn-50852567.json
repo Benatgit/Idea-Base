@@ -1,0 +1,16 @@
+{
+  "id": "hn-50852567",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50852567",
+  "collected": "2026-12-16",
+  "category": "parenting",
+  "problem": "Parents want effective, stable ways to guide children into digital life without relying on rapidly changing technical tips or restrictive rules.",
+  "solutions": [
+    "Delay giving a phone and start with a more limited, non-addictive device like a stationary computer or “toy” laptop, progressing only after the current device is mastered.",
+    "Use a controlled, walled environment with restricted iPad/lifecycle profiles so kids can use approved apps only in limited contexts (e.g., long car rides).",
+    "Model healthy device habits and teach basic skills early (e.g., typing practice) with positive reinforcement."
+  ],
+  "who": "parents of children",
+  "idea": "A parent guide and guided program (with customizable “digital progression” plans and kid-safe device setup checklists) that focuses on evidence-based behavior strategies rather than technical details.",
+  "pain_score": 70
+}

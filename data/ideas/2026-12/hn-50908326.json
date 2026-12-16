@@ -1,0 +1,16 @@
+{
+  "id": "hn-50908326",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50908326",
+  "collected": "2026-12-16",
+  "category": "internal tools",
+  "problem": "Teams are building many internal automations but coworkers rarely reuse them, leading to duplicated tools and added friction and risk.",
+  "solutions": [
+    "Invest in making reusable tools easier by improving interfaces, documentation, error handling, and providing user support.",
+    "Reduce reuse friction by standardizing workflows and encouraging teams to adopt shared tools instead of creating new ones.",
+    "Assess and vet dependencies/attack surfaces so new tools don’t increase risk without review."
+  ],
+  "who": "software teams and toolmakers at companies",
+  "idea": "A tool-internal marketplace/platform that tracks existing automations, recommends them for a given workflow, manages dependency/versioning securely, and includes guided onboarding and support for shared tools.",
+  "pain_score": 1074
+}
