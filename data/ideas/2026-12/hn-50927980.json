@@ -1,0 +1,16 @@
+{
+  "id": "hn-50927980",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50927980",
+  "collected": "2026-12-17",
+  "category": "privacy law",
+  "problem": "A newly passed Canadian privacy law allows the government to compel digital services to embed surveillance capabilities and collect users’ location and app interaction data without judicial authorization and in secret.",
+  "solutions": [
+    "Email or contact MPs to raise opposition early.",
+    "Challenge the law through Charter of Rights lawsuits.",
+    "Read and interpret the bill directly rather than relying only on advocacy interpretations."
+  ],
+  "who": "digital service users and companies operating in Canada",
+  "idea": "Create a privacy-preserving compliance platform that helps services resist or minimize government-mandated surveillance by providing transparency, audit trails, and cryptographic controls.",
+  "pain_score": 4252
+}

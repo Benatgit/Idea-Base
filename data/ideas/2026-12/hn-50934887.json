@@ -1,0 +1,16 @@
+{
+  "id": "hn-50934887",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50934887",
+  "collected": "2026-12-17",
+  "category": "mental health",
+  "problem": "A 23-year-old feels loss of control over his thoughts, experiencing mental clutter and dissatisfaction after heavy LLM/content interactions, and wants practical ways to regain focus and agency.",
+  "solutions": [
+    "Exercise regularly (even just lots of walking) and go outside without consuming content.",
+    "Prioritize sleep (around 7.5 hours) and eat well.",
+    "Quit or reduce doomscrolling/low-quality content and spend more time on longform reading and writing."
+  ],
+  "who": "young adults using heavy online/AI content",
+  "idea": "An app that helps users detox from content loops with scheduled offline activities, sleep/fitness reminders, and guided journaling to rebuild self-directed thinking.",
+  "pain_score": 45
+}

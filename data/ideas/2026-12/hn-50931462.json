@@ -1,0 +1,16 @@
+{
+  "id": "hn-50931462",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50931462",
+  "collected": "2026-12-17",
+  "category": "software development",
+  "problem": "People are questioning whether creating a new programming language with many advanced features is still worthwhile and feasible given modern development practices and AI-assisted coding.",
+  "solutions": [
+    "Research why existing languages with the desired characteristics don’t exist before building a new one.",
+    "Consider whether AI/code agents reduce the practical need for new languages.",
+    "Focus the language effort on a specific goal or target audience rather than trying to combine many features."
+  ],
+  "who": "programming language designers and developers considering building new languages",
+  "idea": "An advisory and feasibility tool that maps desired language features to trade-offs and shows benchmarks and practical gaps versus existing languages, including guidance tuned for AI-assisted development workflows.",
+  "pain_score": 12
+}

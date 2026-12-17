@@ -1,0 +1,16 @@
+{
+  "id": "hn-50933620",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50933620",
+  "collected": "2026-12-17",
+  "category": "cybersecurity",
+  "problem": "People are worried that during the Christmas break attackers will scale up cyber attacks and cause more incidents because security teams and defenses are stretched thin.",
+  "solutions": [
+    "Use quick protective changes before vacation such as fail2ban-style blocking of suspicious probing behavior",
+    "Harden or limit exposure by blocking external access to nonessential services and using VPN for remaining access",
+    "Add decoy or honeypot-style API routes to detect agent-driven reconnaissance"
+  ],
+  "who": "security teams and site owners at small organizations and universities",
+  "idea": "Offer an automated “vacation-mode” cyber defense service that quickly applies hardening, detects agent-driven probing, and deploys decoys/alerting during low-staff periods.",
+  "pain_score": 643
+}

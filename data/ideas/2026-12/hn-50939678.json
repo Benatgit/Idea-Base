@@ -1,0 +1,16 @@
+{
+  "id": "hn-50939678",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50939678",
+  "collected": "2026-12-17",
+  "category": "security",
+  "problem": "People want an easy, secure way to shred or destroy documents at home.",
+  "solutions": [
+    "Use a cross-cut shredder, then burn the shredded paper.",
+    "Clarify whether the documents are digital or paper before choosing a method.",
+    "Burn the documents after shredding if needed."
+  ],
+  "who": "home users",
+  "idea": "Sell an at-home secure document destruction kit that includes a cross-cut shredder guidance and safe shredding/burning disposal instructions.",
+  "pain_score": 9
+}

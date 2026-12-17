@@ -1,0 +1,16 @@
+{
+  "id": "hn-50934336",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50934336",
+  "collected": "2026-12-17",
+  "category": "software quality",
+  "problem": "People report that AI-era software has not become consistently better and is sometimes worse, including more frustrating customer-service experiences and different types of bugs.",
+  "solutions": [
+    "Shift to automated review/testing to catch issues earlier and prevent bugs reaching production.",
+    "Avoid the trap of generating more code without maintaining quality controls.",
+    "Invest in properly tested implementations for AI customer service rather than replacing humans with brittle automation."
+  ],
+  "who": "software users and developers",
+  "idea": "A continuous QA platform that uses AI to test end-to-end customer flows and detect both simple and complex failure modes (e.g., race conditions, logic errors) before deployment.",
+  "pain_score": 179
+}

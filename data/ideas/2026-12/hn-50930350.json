@@ -1,0 +1,15 @@
+{
+  "id": "hn-50930350",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50930350",
+  "collected": "2026-12-17",
+  "category": "streaming",
+  "problem": "Peacock streaming does not work on Linux, leaving Linux users unable to access the service even years after launch.",
+  "solutions": [
+    "Check whether Peacock is blocking Linux via user-agent detection and try overriding the user agent string.",
+    "Pressure the service to add proper Linux support since many other platforms already support it."
+  ],
+  "who": "Linux users",
+  "idea": "A compatibility proxy or browser extension that provides Peacock with a supported playback environment (e.g., user-agent and DRM handling) so Linux users can stream reliably.",
+  "pain_score": 20
+}

@@ -1,0 +1,16 @@
+{
+  "id": "hn-50936177",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50936177",
+  "collected": "2026-12-17",
+  "category": "billing",
+  "problem": "A business cannot access its billing email because Google disabled the account, preventing login, bill delivery, subscription cancellation, and access to other OAuth-linked accounts.",
+  "solutions": [
+    "Contact Google directly (e.g., via appropriate Google contacts mentioned by others) to appeal or get the billing account restored.",
+    "Move billing/contact emails to a custom domain and a more reliable email provider (e.g., Workspace/on a reputable host) and update subscription accounts.",
+    "Use redundancy by avoiding single points of failure for critical services like email, AI, and billing."
+  ],
+  "who": "small business owners using Gmail/Google services for billing and subscriptions",
+  "idea": "Offer an account-billing resilience service that automatically maintains redundant billing/contact emails across providers, monitors account status/charge activity, and provides a one-click migration plan when an email account is disabled.",
+  "pain_score": 691
+}

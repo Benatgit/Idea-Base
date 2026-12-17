@@ -1,0 +1,16 @@
+{
+  "id": "hn-50936068",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50936068",
+  "collected": "2026-12-17",
+  "category": "security",
+  "problem": "People are unsure how urgently they need to patch their PHP installations due to multiple critical CVEs affecting Apache modules, escaping, SQL, and memory corruption.",
+  "solutions": [
+    "Update PHP to the latest patched releases as soon as possible",
+    "Check whether the affected issues are present in the currently deployed PHP version (e.g., whether PHP 7.4 is exposed)",
+    "Verify distro package availability and apply the fixes from Debian/other sources if Ubuntu/Debian lag"
+  ],
+  "who": "web server admins and PHP application owners",
+  "idea": "A security patch monitoring tool that detects installed PHP versions and web server/module combinations, cross-references active CVEs, and provides a clear urgency rating plus upgrade/remediation steps for each OS/distro.",
+  "pain_score": 154
+}

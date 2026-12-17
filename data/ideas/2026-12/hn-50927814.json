@@ -1,0 +1,16 @@
+{
+  "id": "hn-50927814",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50927814",
+  "collected": "2026-12-17",
+  "category": "communication",
+  "problem": "People are being flooded with long, AI-generated message dumps from others, creating disrespect, extra work, and communication breakdown.",
+  "solutions": [
+    "Use shared norms where AI outputs are reviewed by the recipient’s own agent rather than handed directly to humans as task material",
+    "Require that people only share AI text with clear labeling and context, and that the author summarizes or explains instead of dumping pages",
+    "Set workplace rules that AI proxies must identify themselves and that AI drafts are for drafting only, with humans responsible for final content"
+  ],
+  "who": "workplace teams and office workers collaborating with others who use AI agents",
+  "idea": "Create an AI-communication policy and tooling assistant that enforces etiquette (summarize-to-human, require author context), flags “agent dumps,” and routes AI content to the recipient’s agent for selective extraction",
+  "pain_score": 3305
+}

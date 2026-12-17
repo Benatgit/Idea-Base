@@ -1,0 +1,16 @@
+{
+  "id": "hn-50929275",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50929275",
+  "collected": "2026-12-17",
+  "category": "order tracking",
+  "problem": "A customer who paid for a watch is not receiving order update emails, their emails are bouncing, and they had trouble tracking or completing the order process.",
+  "solutions": [
+    "Check the order status by repeatedly using the 'view my order' link to complete any remaining 'final' selections and fees",
+    "Try alternative contact paths in case there is an email delivery/snafu issue (e.g., updated addresses or direct links)",
+    "Look for order progress via community posts or the company CEO’s public updates until the email system is fixed"
+  ],
+  "who": "customers of an online watch/crowdfunded hardware retailer",
+  "idea": "Provide a self-serve order portal with reliable notifications (email/SMS) plus an in-app timeline showing the exact status and whether any required payments or selections are pending.",
+  "pain_score": 10
+}

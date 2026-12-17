@@ -1,0 +1,16 @@
+{
+  "id": "hn-50933107",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50933107",
+  "collected": "2026-12-17",
+  "category": "customer support",
+  "problem": "Users report that Opus 5.5 triggers safety safeguards and blocks or downgrades legitimate research and scripting requests, including topics like local models and ML/security/biomedical work, leading to frustration and subscription regret.",
+  "solutions": [
+    "Switch to alternative models or providers that are less restrictive",
+    "Cancel the subscription or attempt a chargeback if plans changed without clear disclosure",
+    "Use the web interface with different tools/models (e.g., DeepSeek) for tasks that get blocked"
+  ],
+  "who": "ML researchers, developers, and security/biomedical professionals using Anthropic Claude subscriptions",
+  "idea": "Offer a 'research/enterprise mode' with configurable safety policies and audit logs that reduces false positives while still enforcing legitimate compliance.",
+  "pain_score": 1118
+}
