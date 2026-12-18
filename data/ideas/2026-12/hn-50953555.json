@@ -1,0 +1,16 @@
+{
+  "id": "hn-50953555",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50953555",
+  "collected": "2026-12-18",
+  "category": "online moderation",
+  "problem": "People are noticing an uptick of unusual typos on HN and are unsure whether they come from human behavior or bots/LLM-generated content.",
+  "solutions": [
+    "Don’t correct minor typos intentionally to signal human-written, handcrafted content.",
+    "Improve input/keyboard accuracy (e.g., fix iOS keyboard autocorrect issues) to reduce unintended typos.",
+    "Develop methods to distinguish human-written posts from LLM/bot output as typo patterns increase."
+  ],
+  "who": "HN users and moderators",
+  "idea": "A browser extension or moderation tool that flags suspicious typo patterns and other signals to help identify potential bot/LLM-generated comments.",
+  "pain_score": 104
+}

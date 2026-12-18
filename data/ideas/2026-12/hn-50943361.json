@@ -1,0 +1,16 @@
+{
+  "id": "hn-50943361",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50943361",
+  "collected": "2026-12-18",
+  "category": "web access",
+  "problem": "Cloudflare CAPTCHA loops endlessly for some users, preventing them from accessing many websites.",
+  "solutions": [
+    "Try a different browser or disable private/incognito mode",
+    "Check for VPN/proxy use or other signals that may trigger CAPTCHA failures",
+    "Use non-bot forums or proper support channels for guidance"
+  ],
+  "who": "users attempting to browse websites protected by Cloudflare",
+  "idea": "A browser extension or troubleshooting tool that detects common CAPTCHA loop triggers (incognito, VPN/proxy, IP reputation) and guides users to a quick fix.",
+  "pain_score": 24
+}

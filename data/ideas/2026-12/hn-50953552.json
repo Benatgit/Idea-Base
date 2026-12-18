@@ -1,0 +1,12 @@
+{
+  "id": "hn-50953552",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50953552",
+  "collected": "2026-12-18",
+  "category": "technology policy",
+  "problem": "People are concerned that widespread AI/LLM use is harming the internet and society, concentrating power in a few companies, and causing disruptive changes that stress users.",
+  "solutions": [],
+  "who": "software developers and tech users",
+  "idea": "Create governance and accountability tooling (e.g., model transparency/public release windows and verification-focused AI guidelines) to reduce negative societal and internet impacts.",
+  "pain_score": 27
+}

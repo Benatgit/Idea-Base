@@ -1,0 +1,16 @@
+{
+  "id": "hn-50947176",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50947176",
+  "collected": "2026-12-18",
+  "category": "risk preparedness",
+  "problem": "People are concerned about an impending cybersecurity crisis and want practical backup plans and preparations to handle disruptions.",
+  "solutions": [
+    "Use security-focused measures like quantum security",
+    "Stock basic supplies (food, water, toilet paper) and ensure power with a gas generator and solar-powered radio",
+    "Prepare a resilient home setup with backup power (e.g., propane generator) and water access"
+  ],
+  "who": "people worried about cybersecurity-related disruptions",
+  "idea": "A subscription-based readiness planner that provides tailored, realistic checklists (power, communications, supplies, and basic cyber hygiene) for different households and budgets.",
+  "pain_score": 18
+}

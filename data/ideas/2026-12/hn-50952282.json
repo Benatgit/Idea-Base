@@ -1,0 +1,16 @@
+{
+  "id": "hn-50952282",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50952282",
+  "collected": "2026-12-18",
+  "category": "finance",
+  "problem": "People are worried about how to safeguard their savings and investments amid financial institution failures and account lockout/de-banking risks beyond basic account security.",
+  "solutions": [
+    "Spread assets across multiple institutions to avoid a single point of failure",
+    "Add more institutions and distribute holdings more evenly",
+    "Research and choose institutions considered more trustworthy"
+  ],
+  "who": "individual investors and savers",
+  "idea": "A personal finance risk-audit service that recommends how to diversify accounts/institutions and provides guidance on safeguards against de-banking and account lockouts.",
+  "pain_score": 9
+}

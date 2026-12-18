@@ -1,0 +1,16 @@
+{
+  "id": "hn-50948807",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50948807",
+  "collected": "2026-12-18",
+  "category": "product development",
+  "problem": "People find AI unreliable for creative/front-end work, generating genuinely useful ideas, and producing trustworthy outputs.",
+  "solutions": [
+    "Use AI for drafting but have humans revise and verify for accuracy and trustworthiness",
+    "Provide clear formatting/verbosity/UX requirements so outputs are less likely to become outdated or inconsistent",
+    "Set expectations and choose tools/workflows that match AI’s strengths rather than forcing it into creative tasks"
+  ],
+  "who": "builders, developers, and professionals using AI in apps and writing",
+  "idea": "An AI-assisted workflow tool that enforces front-end/style guidelines and includes a verification layer for correctness and freshness of generated content.",
+  "pain_score": 34
+}

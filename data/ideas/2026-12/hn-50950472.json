@@ -1,0 +1,16 @@
+{
+  "id": "hn-50950472",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50950472",
+  "collected": "2026-12-18",
+  "category": "community",
+  "problem": "People want HN to have a built-in /meet page for organizing and finding local in-person meetups but worry about losing HN’s low-friction, privacy-preserving experience and about publicly linking identity to hometown.",
+  "solutions": [
+    "Add a Meet page that mainly lists HN meetups and keeps user sign-up/commenting optional",
+    "Use location forums/sections that are only visible to users who opt in, limiting visibility to avoid easy identification",
+    "Start with optional community posting (e.g., “Meet HN:” threads) and rely on existing unofficial feeds before building a dedicated feature"
+  ],
+  "who": "HN users and meetup organizers",
+  "idea": "A privacy-aware “Meet HN” hub that lists curated local meetups and only shows location-specific participation to opted-in users.",
+  "pain_score": 418
+}

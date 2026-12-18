@@ -1,0 +1,12 @@
+{
+  "id": "hn-50942900",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50942900",
+  "collected": "2026-12-18",
+  "category": "web access",
+  "problem": "Google search results stop after the third page and require users to sign in to continue viewing more results.",
+  "solutions": [],
+  "who": "regular internet users searching on Google",
+  "idea": "Create a privacy-preserving search browsing tool or browser extension that caches and preloads additional results without requiring forced sign-in.",
+  "pain_score": 13
+}

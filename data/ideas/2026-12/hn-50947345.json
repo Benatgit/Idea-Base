@@ -1,0 +1,16 @@
+{
+  "id": "hn-50947345",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50947345",
+  "collected": "2026-12-18",
+  "category": "tui",
+  "problem": "People want ways for TUI-based agents to display complex diagrams while preserving diagram meaning and working within terminal limitations.",
+  "solutions": [
+    "Have the model generate an SVG and render it in the terminal via existing harnesses or a custom GUI harness.",
+    "Use diagram DSLs like PlantUML/C4 so the meaning is preserved and only the rendered output is shown in the TUI.",
+    "Render diagrams to images using tools like d2 and display them in the terminal (e.g., via chafa), or rely on terminal graphics support like Sixel."
+  ],
+  "who": "developers building TUI-based AI/LLM agents",
+  "idea": "A TUI diagram rendering service/tool that lets agents emit high-level diagram descriptions (PlantUML/C4/SVG) and automatically converts them into terminal-compatible visuals with preserved semantics.",
+  "pain_score": 18
+}

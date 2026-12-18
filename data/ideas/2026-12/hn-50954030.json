@@ -1,0 +1,16 @@
+{
+  "id": "hn-50954030",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50954030",
+  "collected": "2026-12-18",
+  "category": "legal",
+  "problem": "People are questioning why software and content licensing should matter in the AI age when AI developers can train on copyrighted human work and generate outputs without respecting licenses.",
+  "solutions": [
+    "Reform copyright/licensing to reflect how AI training and generation actually works",
+    "Require clearer licensing terms or compensation for commercial AI models trained on copyrighted material",
+    "Limit use of copyrighted materials for commercial AI or make compliance/publishing requirements stricter"
+  ],
+  "who": "AI developers and content/software creators",
+  "idea": "An AI licensing and training-rights compliance platform that tracks permitted datasets/licensed works and generates audit-ready documentation for model training and commercialization.",
+  "pain_score": 58
+}

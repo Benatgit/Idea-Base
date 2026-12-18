@@ -1,0 +1,16 @@
+{
+  "id": "hn-50946368",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50946368",
+  "collected": "2026-12-18",
+  "category": "customer support",
+  "problem": "Reddit is increasingly forcing desktop browser visitors to authenticate before they can browse, making it annoying to view content without logging in and undermining user anonymity.",
+  "solutions": [
+    "Use another browsing experience or an alternative site instead of Reddit.",
+    "Stay on older or different Reddit endpoints that may not trigger login as quickly.",
+    "Log in with an account if you want uninterrupted access."
+  ],
+  "who": "Reddit users who prefer browsing without logging in",
+  "idea": "A browser extension or privacy-focused tool that provides limited, logged-out viewing options for sites like Reddit without constant login prompts.",
+  "pain_score": 20
+}

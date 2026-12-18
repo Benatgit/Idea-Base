@@ -1,0 +1,16 @@
+{
+  "id": "hn-50944201",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50944201",
+  "collected": "2026-12-18",
+  "category": "customer acquisition",
+  "problem": "Early-stage founders struggle to consistently acquire their first customers and often take months to see real traction.",
+  "solutions": [
+    "Identify recurring problems in communities you care about and build an MVP to address them.",
+    "Reach out with 1:1 emails and expect customer acquisition to take weeks rather than days.",
+    "Participate in relevant communities by helping people first instead of selling or advertising."
+  ],
+  "who": "early-stage startup founders and freelancers",
+  "idea": "A customer-acquisition assistant that monitors niche community discussions, detects recurring needs, and generates outreach/MVP suggestions tailored to those problems.",
+  "pain_score": 11
+}

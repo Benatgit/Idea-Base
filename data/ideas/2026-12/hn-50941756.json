@@ -1,0 +1,16 @@
+{
+  "id": "hn-50941756",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50941756",
+  "collected": "2026-12-18",
+  "category": "account recovery",
+  "problem": "People are getting locked out of Google (and other major) accounts despite providing correct credentials and 2FA, with slow or nonexistent recovery options that can block access to essential email and device management.",
+  "solutions": [
+    "Stop using Google for authentication and move to alternatives (including using password manager or passkeys).",
+    "Use passkeys stored in a password manager rather than relying on provider recovery flows.",
+    "Pass legislation requiring providers to offer reasonable account-recovery recourse when lockouts occur."
+  ],
+  "who": "long-time users and small organizations relying on Google Workspace",
+  "idea": "An account-access resilience service that provides federated, provider-independent authentication (e.g., passkey-based with escrow/backup recovery) to reduce lockouts from any single platform.",
+  "pain_score": 28
+}
