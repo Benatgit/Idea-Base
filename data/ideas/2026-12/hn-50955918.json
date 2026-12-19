@@ -1,0 +1,16 @@
+{
+  "id": "hn-50955918",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50955918",
+  "collected": "2026-12-19",
+  "category": "domain transfer",
+  "problem": "A domain transfer to Wix was refunded, the account was locked, and Wix is refusing to unlock access or provide the EPP/Auth code while claiming the domain is no longer the user’s property.",
+  "solutions": [
+    "File an ICANN complaint and keep responding with the additional evidence requested to meet the registrar’s requirements.",
+    "Escalate through official ICANN/registry dispute channels until the registrar provides the Auth code or restores access.",
+    "Document all correspondence and submit identity verification via any secure method provided, while requesting a secure upload link."
+  ],
+  "who": "domain owners and small website operators",
+  "idea": "A domain-escrow and dispute-resolution service that temporarily holds transfer status, provides secure KYC submission, and assists users in expediting Auth code release during registrar lockouts.",
+  "pain_score": 33
+}

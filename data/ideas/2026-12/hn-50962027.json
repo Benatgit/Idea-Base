@@ -1,0 +1,16 @@
+{
+  "id": "hn-50962027",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50962027",
+  "collected": "2026-12-19",
+  "category": "accessibility",
+  "problem": "Users want a dark-mode option for the HN website to make nighttime reading easier.",
+  "solutions": [
+    "Use system-level dark mode with site styling via `prefers-color-scheme` instead of per-site toggles",
+    "Install or use a browser extension or fork that adds dark mode to HN",
+    "Use a dark-mode-friendly third-party app for interacting with HN"
+  ],
+  "who": "HN daily users and people who read at night",
+  "idea": "A compliant HN dark-mode feature that respects `prefers-color-scheme` and optionally offers a user toggle, backed by official themes and minimal UI changes.",
+  "pain_score": 41
+}

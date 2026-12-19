@@ -1,0 +1,16 @@
+{
+  "id": "hn-50957706",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50957706",
+  "collected": "2026-12-19",
+  "category": "ai subscriptions",
+  "problem": "People want recommendations for the best affordable AI subscription (around $20/month) to experiment with personal side projects without hitting usage limits.",
+  "solutions": [
+    "Use Gemini 4 Neon on a Pro plan (with care to disable/avoid token-eating agent features).",
+    "Add OpenCode Go for build-heavy months as an add-on to ChatGPT Plus.",
+    "Choose between Claude and ChatGPT plans (and Gemini) as largely interchangeable when paired with coding tools like Claude Code/Codex."
+  ],
+  "who": "side project builders and personal AI users",
+  "idea": "Create a comparison-and-budgeting service that recommends the best value AI plan for a user's tasks and estimated monthly token needs, including guidance on model selection and avoiding token-heavy agents.",
+  "pain_score": 29
+}

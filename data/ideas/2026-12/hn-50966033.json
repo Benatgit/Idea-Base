@@ -1,0 +1,15 @@
+{
+  "id": "hn-50966033",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50966033",
+  "collected": "2026-12-19",
+  "category": "ai evaluation",
+  "problem": "Current LLMs often fail at tasks requiring real-world, creative, out-of-the-box judgment and practical evaluation even when given extensive context and review loops.",
+  "solutions": [
+    "Train or use more specialized/agentic LLMs tailored for the specific task domain instead of relying on general all-rounder models.",
+    "Improve evaluation methods to match real human perception and constraints (e.g., how quickly people scan moving video)."
+  ],
+  "who": "people building workflows with LLMs for creative and product review tasks",
+  "idea": "A specialized “street-smart” evaluation agent that benchmarks outputs against human-like task conditions and provides actionable fixes to prompts and review setups.",
+  "pain_score": 10
+}

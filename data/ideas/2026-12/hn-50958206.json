@@ -1,0 +1,15 @@
+{
+  "id": "hn-50958206",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50958206",
+  "collected": "2026-12-19",
+  "category": "content quality",
+  "problem": "Viewers are frustrated that some YouTube creators are using AI avatars, cloned voices, and LLM-written scripts to publish videos that seem less authentic and lower quality.",
+  "solutions": [
+    "Block or unsubscribe from channels that use AI-generated scripts, cloned voices, or clickbait/thumbnails.",
+    "Choose/shift to alternative video platforms that are less prone to AI content abuse."
+  ],
+  "who": "regular YouTube viewers and hobby creators",
+  "idea": "Create a verification and labeling service (or YouTube extension) that flags AI-generated/cloned voice and LLM-written scripts so audiences can filter or avoid them.",
+  "pain_score": 83
+}

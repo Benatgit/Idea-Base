@@ -1,0 +1,16 @@
+{
+  "id": "hn-50951233",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50951233",
+  "collected": "2026-12-19",
+  "category": "software development",
+  "problem": "Pull requests have become burdensome and overly automated due to AI, making collaboration and validation feel worse than before.",
+  "solutions": [
+    "Shift collaboration from PRs to an RFC-centered workflow with team review and lead prioritization.",
+    "Use a turn-based pair-engineer process with explicit attestation and recorded decision history (similar to Sentience Records).",
+    "Have AI agents handle implementation, code review, and operational tasks while engineers focus on intent, architecture, and behavior validation."
+  ],
+  "who": "software engineers and teams",
+  "idea": "A collaboration platform/workflow tool that replaces PR-centric reviews with RFC-driven planning and turn-based agent-assisted implementation plus signed attestation and recorded decision history.",
+  "pain_score": 16
+}

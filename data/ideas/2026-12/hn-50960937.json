@@ -1,0 +1,16 @@
+{
+  "id": "hn-50960937",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50960937",
+  "collected": "2026-12-19",
+  "category": "machine learning",
+  "problem": "People want practical ways for individuals to help improve open LLMs despite limits on pretraining research and limited resources.",
+  "solutions": [
+    "Create an open, training-only project that collects community conversation data for use with open models and research, with restrictions on commercial use.",
+    "If you can’t pretrain, do post-training/fine-tuning of small models on consumer GPUs (e.g., using PEFT) by adapting published post-training datasets/methods to add desired behaviors.",
+    "Distill domain knowledge into high-quality RL environments and run RL-based post-training; also improve model efficiency for training and inference."
+  ],
+  "who": "individual AI researchers and open-model contributors",
+  "idea": "Build a community-run open post-training benchmark and dataset pipeline that turns user-submitted session logs into standardized RL/fine-tuning tasks specifically for open models under clear usage rules.",
+  "pain_score": 637
+}

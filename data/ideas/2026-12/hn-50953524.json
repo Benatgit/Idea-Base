@@ -1,0 +1,16 @@
+{
+  "id": "hn-50953524",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50953524",
+  "collected": "2026-12-19",
+  "category": "web accessibility",
+  "problem": "Some Reddit users can no longer access old.reddit multireddit pages and instead get blocked by network security, with features reportedly removed or inaccessible.",
+  "solutions": [
+    "Use old.reddit instead of the new site.",
+    "Stop using Reddit.",
+    "File a ticket with Reddit after the network security block to investigate the access issue."
+  ],
+  "who": "Reddit users who rely on old.reddit and multireddit for anonymous browsing",
+  "idea": "A third-party Reddit multireddit aggregator/mirroring service that preserves combined-subreddit browsing via a stable URL and supports anonymous/lurking views.",
+  "pain_score": 16
+}

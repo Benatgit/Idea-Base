@@ -1,0 +1,16 @@
+{
+  "id": "hn-50962809",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50962809",
+  "collected": "2026-12-19",
+  "category": "domain transfer",
+  "problem": "A domain owner was blocked and refused an auth/EPP code by Wix after a domain transfer refund, with Wix claiming ownership and making slow, insecure KYC evidence requests.",
+  "solutions": [
+    "Use a dedicated domain registrar instead of website builders like Wix and avoid reseller registrar issues.",
+    "Rely on the correct transfer outcome: if the transfer is refused/refunded, it should be treated as failed and revert to the original registrar.",
+    "Voluntarily complete proper KYC with a reputable registrar to prevent lockouts."
+  ],
+  "who": "domain owners and investors",
+  "idea": "A domain-transfer support service that verifies transfer status with registries, escalates ICANN cases faster, and provides a guided path to restore account access and obtain EPP/auth codes securely.",
+  "pain_score": 1219
+}

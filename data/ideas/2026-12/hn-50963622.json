@@ -1,0 +1,16 @@
+{
+  "id": "hn-50963622",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50963622",
+  "collected": "2026-12-19",
+  "category": "content authenticity",
+  "problem": "People worry about how society will cope if most digital content becomes indistinguishable from human-made, making authenticity and trust hard to verify.",
+  "solutions": [
+    "Move toward in-person events and live performances to preserve human connection and audience trust",
+    "Adopt content verification mechanisms (e.g., identity checks, webcam/passport verification) for postings",
+    "Increase the value of human-authenticated content and enable niche subcultures around personalized or authenticated creation"
+  ],
+  "who": "content creators and digital platform users",
+  "idea": "Build an “authenticity layer” for media that provides cryptographic provenance and human-verified identity attestations for uploads.",
+  "pain_score": 18
+}

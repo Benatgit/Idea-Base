@@ -1,0 +1,12 @@
+{
+  "id": "hn-50958895",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50958895",
+  "collected": "2026-12-19",
+  "category": "tools",
+  "problem": "Researchers notice that LLM performance appears to degrade over time, affecting their ability to understand tasks and experiments, and they wonder whether labs intentionally make models worse before releases.",
+  "solutions": [],
+  "who": "masters students and AI/LLM users running ongoing research experiments",
+  "idea": "Create an LLM performance monitoring and regression-testing service that continuously benchmarks a model across the user’s typical prompts and flags significant capability drops over time.",
+  "pain_score": 9
+}
