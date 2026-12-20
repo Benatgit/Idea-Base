@@ -1,0 +1,16 @@
+{
+  "id": "hn-50971229",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50971229",
+  "collected": "2026-12-20",
+  "category": "research publication",
+  "problem": "An author is unsure how to responsibly submit and disclose research papers co-written with AI, especially when they are not fully confident they understand all parts of the proof.",
+  "solutions": [
+    "Ask a qualified peer reviewer or professor to review the draft before submission and follow the journal’s author instructions.",
+    "Fully understand and verify the entire proof before submitting, since incomplete understanding makes the paper unsuitable for publication.",
+    "Avoid submitting incomplete or context-insensitive work and focus on shared understanding with appropriate academic norms."
+  ],
+  "who": "independent researchers and non-academic authors using AI to co-write papers",
+  "idea": "Create a service that helps AI-assisted research authors prepare compliant disclosures, proof-read for completeness, and tailor submissions to specific journal or arXiv guidelines.",
+  "pain_score": 26
+}

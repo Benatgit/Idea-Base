@@ -1,0 +1,16 @@
+{
+  "id": "hn-50955234",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50955234",
+  "collected": "2026-12-20",
+  "category": "customer support",
+  "problem": "FreshBooks has an ongoing outage and vague communication about a security incident, creating urgent billing and cash-flow disruption for freelancers and small businesses.",
+  "solutions": [
+    "Switch invoicing to alternatives like Stripe Invoicing + Billing as a temporary workaround",
+    "Use manual invoicing/payment methods such as PayPal Invoices for urgent bills",
+    "Alert clients not to update payment details because scammers may send fake emails during the incident"
+  ],
+  "who": "freelancers and small business owners who rely on FreshBooks for invoicing",
+  "idea": "Offer an incident-aware invoicing continuity service that automatically routes invoices to backup providers (e.g., Stripe) and sends client-safe payment instructions during outages.",
+  "pain_score": 18
+}

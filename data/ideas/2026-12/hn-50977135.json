@@ -1,0 +1,16 @@
+{
+  "id": "hn-50977135",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50977135",
+  "collected": "2026-12-20",
+  "category": "future planning",
+  "problem": "People are uncertain how AI-driven software automation will change competition and future job/business dynamics, especially for SaaS and independent developers.",
+  "solutions": [
+    "Focus on higher-value work like problem identification, specification, and stakeholder communication as coding time shrinks",
+    "Develop/offer services that orchestrate AI and automate workflows rather than traditional low-end SaaS",
+    "Use AI forecasts/resources (e.g., AI trend roadmaps) to plan and adapt"
+  ],
+  "who": "software developers, independent contractors, and small-to-mid SaaS businesses",
+  "idea": "Create an AI transition advisory and implementation service that helps businesses and freelancers identify where AI will remove their current advantage and how to reposition with AI orchestration, automation, and new service offerings.",
+  "pain_score": 356
+}

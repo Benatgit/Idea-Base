@@ -1,0 +1,16 @@
+{
+  "id": "hn-50968353",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50968353",
+  "collected": "2026-12-20",
+  "category": "research tools",
+  "problem": "An AI model is inconsistently refusing to help with biology-adjacent research code and grant-related tasks due to safety safeguards.",
+  "solutions": [
+    "Use alternative AI providers/models that are more permissive for similar biology coding tasks",
+    "Rely on more open or less restricted models/weights and switch workflows when safeguards trigger",
+    "Try enterprise or certified access paths (even though they may be unreliable) that can lift certain safety restrictions"
+  ],
+  "who": "biomedical and biology researchers and computational scientists",
+  "idea": "Create a research-focused coding assistant with configurable, field-specific safety policies and auditable refusal reasons that can work reliably for ML and bioinformatics tasks.",
+  "pain_score": 2740
+}

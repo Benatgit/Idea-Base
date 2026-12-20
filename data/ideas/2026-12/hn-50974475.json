@@ -1,0 +1,16 @@
+{
+  "id": "hn-50974475",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50974475",
+  "collected": "2026-12-20",
+  "category": "product design",
+  "problem": "People are unsure whether software should become headless as AI agents can execute tasks across apps, and they worry about how UI changes will affect user effort, frustration, and churn.",
+  "solutions": [
+    "Treat headless execution as an addition while keeping traditional UIs for introduction, fallback, and capability visibility",
+    "Build the best AI UI/workbench so users can pull data from multiple sources and review results effectively",
+    "Expose the same API for tasks via both UI and agents to reduce the need for users to articulate prompts from memory"
+  ],
+  "who": "AI product builders and software companies",
+  "idea": "Create an AI agent “workbench” UI layer that keeps familiar visible workflows while routing execution through headless integrations and providing clear review/correction tooling.",
+  "pain_score": 24
+}

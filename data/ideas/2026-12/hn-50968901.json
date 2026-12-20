@@ -1,0 +1,16 @@
+{
+  "id": "hn-50968901",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50968901",
+  "collected": "2026-12-20",
+  "category": "customer support",
+  "problem": "LinkedIn appears to use dark-pattern tactics to restrict access to service request information unless users pay premium, and then hides prior requests, making it hard to verify and contact people after subscribing.",
+  "solutions": [
+    "Report the conduct to a state attorney general and/or via https://reportfraud.ftc.gov/.",
+    "Cancel the premium subscription if the service-request leads are low quality or misleading.",
+    "Avoid relying on LinkedIn’s restricted lead/contact flow for business outreach."
+  ],
+  "who": "LinkedIn Premium subscribers and independent professionals offering services on their profiles",
+  "idea": "A browser extension or service that archives and displays LinkedIn service request notifications/leads details consistently (and flags when access changes after payment) so users can verify and act without being locked out.",
+  "pain_score": 1054
+}

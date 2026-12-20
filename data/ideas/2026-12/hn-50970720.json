@@ -1,0 +1,16 @@
+{
+  "id": "hn-50970720",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50970720",
+  "collected": "2026-12-20",
+  "category": "content moderation",
+  "problem": "AI-related posts are dominating the site and attracting low-quality noise that degrades the overall reading and discussion experience.",
+  "solutions": [
+    "Hide or filter AI-related stories from the feed.",
+    "Use an external filtering tool that excludes AI content (e.g., unslop.news).",
+    "Rely on improved moderation or filtering changes to reduce AI spam and dominance."
+  ],
+  "who": "HN regular readers and moderators",
+  "idea": "A configurable HN feed filter/browser extension that lets users hide or downrank AI-related posts and AI-spam services while preserving other high-quality discussions.",
+  "pain_score": 52
+}

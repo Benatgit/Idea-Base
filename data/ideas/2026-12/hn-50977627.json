@@ -1,0 +1,12 @@
+{
+  "id": "hn-50977627",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50977627",
+  "collected": "2026-12-20",
+  "category": "technology trends",
+  "problem": "People are trying to predict what real-world trends and challenges will look like in 2027, especially around AI capabilities, computing, and security.",
+  "solutions": [],
+  "who": "developers and tech professionals",
+  "idea": "Create an interactive 2027 trend forecast dashboard that aggregates community predictions into scenarios (AI, security, compute, software platforms) and tracks signals over time.",
+  "pain_score": 160
+}

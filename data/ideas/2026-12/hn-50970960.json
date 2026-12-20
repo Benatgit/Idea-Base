@@ -1,0 +1,16 @@
+{
+  "id": "hn-50970960",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50970960",
+  "collected": "2026-12-20",
+  "category": "content writing",
+  "problem": "People are noticing a decline in the use of em-dashes in AI-generated text and are concerned it makes writing feel less human or changes their preferred punctuation style.",
+  "solutions": [
+    "Prompt the LLM to use or not use specific punctuation like em-dashes.",
+    "Train or provide conversion/rules to adjust AI output toward more human-like formatting, including punctuation.",
+    "Teach an LLM to convert LLM-like text into human-like text so punctuation patterns improve."
+  ],
+  "who": "writers and editors using AI text generators",
+  "idea": "A writing/formatting tool or prompt library that automatically detects and normalizes punctuation (e.g., em-dashes vs semicolons) to match a user’s style guide and desired “human” conventions.",
+  "pain_score": 13
+}

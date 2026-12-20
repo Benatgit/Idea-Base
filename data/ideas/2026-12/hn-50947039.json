@@ -1,0 +1,16 @@
+{
+  "id": "hn-50947039",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50947039",
+  "collected": "2026-12-20",
+  "category": "reliability",
+  "problem": "Users find that even current “SOTA” LLMs hallucinate answers and fabricated links, making them unreliable for real-world search and decision workflows, especially on free/basic plans.",
+  "solutions": [
+    "Treat hallucinations as an unsolved limitation and don’t rely on LLM outputs without verification.",
+    "Use mechanisms that prevent the model from having to invent answers (i.e., reduce cases where it can’t be grounded).",
+    "Assume certain failures are bugs and report/adjust based on observed behavior."
+  ],
+  "who": "people building workflows or products on top of LLMs and users relying on them for web-search-style answers",
+  "idea": "A browser/chat plugin that automatically generates search queries, verifies cited sources against live results, and flags or blocks responses that include unsupported links or ungrounded claims.",
+  "pain_score": 10
+}

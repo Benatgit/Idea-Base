@@ -1,0 +1,16 @@
+{
+  "id": "hn-50968692",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50968692",
+  "collected": "2026-12-20",
+  "category": "policy verification",
+  "problem": "People want ways to make an AI development slowdown or agreement verifiable so countries don’t secretly continue frontier training and fall behind.",
+  "solutions": [
+    "Limit total access to AI-training hardware such as GPUs by country, with only a small number of eligible suppliers.",
+    "Conduct regular inspections of major AI datacenters, since large facilities are harder to hide.",
+    "Restrict private companies’ ability to keep developing frontier models if major powers coordinate."
+  ],
+  "who": "researchers and policymakers debating AI regulation",
+  "idea": "Create an international AI infrastructure inspection regime that combines GPU/compute licensing, auditable training run reporting, and periodic third-party verification of large datacenters.",
+  "pain_score": 8
+}
