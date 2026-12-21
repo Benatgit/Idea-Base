@@ -1,0 +1,16 @@
+{
+  "id": "hn-50984099",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50984099",
+  "collected": "2026-12-21",
+  "category": "software development",
+  "problem": "A team is trying to build a product that centralizes and keeps distributed company knowledge up to date, but they're uncertain whether AI can reliably recreate the needed deep retrieval/entity architecture and handle the hard unsolved linking and grouping decisions.",
+  "solutions": [
+    "Use AI to accelerate early development but handle complex parts like payments, publishing, and database management step by step",
+    "Avoid unsupervised coding agents and keep strong human supervision",
+    "Rely on LLMs/AI for partial tasks like categorization/linking but expect the final architecture decisions to require engineering"
+  ],
+  "who": "tech product teams building knowledge management/retrieval systems",
+  "idea": "An AI-assisted knowledge centralization platform that combines human-defined entity/linking rules with retrieval suggestions and continuous validation to keep documentation synchronized safely.",
+  "pain_score": 51
+}

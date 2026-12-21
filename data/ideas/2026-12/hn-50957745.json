@@ -1,0 +1,16 @@
+{
+  "id": "hn-50957745",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50957745",
+  "collected": "2026-12-21",
+  "category": "software quality",
+  "problem": "Some developers feel the rise of AI/agentic coding is reducing the importance of human code quality practices like Clean Code, testing, and readable architecture.",
+  "solutions": [
+    "Create guardrails and constraints for agents, using deterministic tooling to measure code changes/equality",
+    "Rely more heavily on extensive automated tests to ensure agent-generated code remains correct",
+    "Shift focus from manual code readability to AI feedback loops and correctness via tests"
+  ],
+  "who": "software engineers and teams focused on code quality and maintainable architecture",
+  "idea": "A CI/CD quality platform that enforces Clean-Code-like standards through automated linting, deterministic checks, and proof/test coverage for agent-generated code.",
+  "pain_score": 17
+}

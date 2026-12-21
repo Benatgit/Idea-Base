@@ -1,0 +1,16 @@
+{
+  "id": "hn-50995296",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50995296",
+  "collected": "2026-12-21",
+  "category": "open source",
+  "problem": "Whether AI-generated projects should publish the exact prompts used, given that outputs may not be deterministic and reproducing results can be difficult.",
+  "solutions": [
+    "Don’t publish prompts alone because the prompt-to-code pipeline is non-deterministic.",
+    "Publish both prompts and source code, noting generation settings like temperature to improve reproducibility.",
+    "Track or validate the prompt plus the resulting code since exact regeneration may fail due to randomness."
+  ],
+  "who": "AI-assisted developers and open-source maintainers",
+  "idea": "A versioned “AI generation manifest” tool that records model, prompt, temperature/settings, and the produced artifacts so others can reproduce or audit AI-based code generation.",
+  "pain_score": 13
+}

@@ -1,0 +1,16 @@
+{
+  "id": "hn-50990965",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50990965",
+  "collected": "2026-12-21",
+  "category": "software security",
+  "problem": "Teams struggle to reliably security-test AI-generated applications before deployment, especially for authentication, access control, and business-logic/API vulnerabilities.",
+  "solutions": [
+    "Use automated security tools like OWASP ZAP for web testing, Trivy for dependency/container scanning, and testssl.sh for TLS checks, then rerun scans after fixes.",
+    "Compare scan results before and after remediation to verify issues are resolved.",
+    "Augment scanning with app-specific tests for authentication, access control, and business logic since tools may miss these."
+  ],
+  "who": "software teams deploying AI-generated applications",
+  "idea": "A CI/CD security-testing service specialized for AI-generated apps that combines standard scanners with automated generation of app-specific access-control and business-logic test cases.",
+  "pain_score": 11
+}

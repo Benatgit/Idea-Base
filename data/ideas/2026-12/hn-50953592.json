@@ -1,0 +1,16 @@
+{
+  "id": "hn-50953592",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50953592",
+  "collected": "2026-12-21",
+  "category": "writing",
+  "problem": "People find that AI tools like Claude and Gemini often produce machine-like writing that requires extensive editing and can introduce formatting and detail issues.",
+  "solutions": [
+    "Use one model to draft/verify text and then do multiple rounds of edits yourself",
+    "Iteratively edit the output using the other model to improve quality",
+    "Instruct the model to limit output length (words/characters) to reduce verbosity"
+  ],
+  "who": "people using AI assistants to edit and generate text",
+  "idea": "An AI writing editor that enforces human-readable style constraints (e.g., punctuation like em dashes), preserves key facts, and flags likely tone/verbosity problems before the user has to do heavy manual cleanup.",
+  "pain_score": 9
+}

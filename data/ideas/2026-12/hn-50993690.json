@@ -1,0 +1,16 @@
+{
+  "id": "hn-50993690",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50993690",
+  "collected": "2026-12-21",
+  "category": "product development",
+  "problem": "Many users are not seeing noticeable product improvements from coding AI beyond adding an \"ask AI\" button, while they expected broader changes in consumer and business software.",
+  "solutions": [
+    "Use AI to build and maintain self-owned tools instead of relying on SaaS for incremental features.",
+    "Reinvest engineering time into security, quality, and test coverage that may not be obvious to end users but reduces hidden bugs.",
+    "Reduce constraints from replatforming delays, legacy migrations, and organizational approval bottlenecks to enable bigger releases."
+  ],
+  "who": "software users and product stakeholders",
+  "idea": "A product-insight and release-optimization service that surfaces hidden AI-driven improvements (bug fixes, performance/security gains) and recommends high-impact UX changes for software teams.",
+  "pain_score": 929
+}

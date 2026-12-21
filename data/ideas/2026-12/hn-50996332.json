@@ -1,0 +1,15 @@
+{
+  "id": "hn-50996332",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50996332",
+  "collected": "2026-12-21",
+  "category": "product strategy",
+  "problem": "AI assistants don’t offer a dedicated email service, leaving a gap in how users want to connect and retain users via email.",
+  "solutions": [
+    "Use reliable sending domains/IPs and improve deliverability to avoid being blocked",
+    "Offer the service only as a cost-contained, low-liability product or partnership rather than operating it directly"
+  ],
+  "who": "AI assistant users and product teams",
+  "idea": "A compliant, deliverability-focused AI email service that sends from warmed, vetted domains and provides templates/workflows to reduce spam blocking and liability risk.",
+  "pain_score": 8
+}
