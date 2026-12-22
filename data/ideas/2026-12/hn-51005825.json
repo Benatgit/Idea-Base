@@ -1,0 +1,16 @@
+{
+  "id": "hn-51005825",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51005825",
+  "collected": "2026-12-22",
+  "category": "software development",
+  "problem": "People are worried that AI will replace human-written code and make traditional software engineering practices like code review and PR-based development less meaningful or understandable.",
+  "solutions": [
+    "Shift software engineering focus toward architecture, user-centered design, and coordination while delegating implementation to AI.",
+    "Invest in research and methods to prove software correctness and reliability as AI-generated code becomes common.",
+    "Update education and institutions to emphasize what software to build and why, rather than how to manually write code."
+  ],
+  "who": "software engineers and product builders",
+  "idea": "Build tooling that turns AI-generated changes into verifiable, human-auditable specs (e.g., automatic test/contract generation, change summaries, and formal or semi-formal correctness checks) so teams can review AI-produced code safely.",
+  "pain_score": 41
+}

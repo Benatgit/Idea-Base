@@ -1,0 +1,16 @@
+{
+  "id": "hn-51002896",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51002896",
+  "collected": "2026-12-22",
+  "category": "ai coding",
+  "problem": "People who relied on Claude Code for agentic coding are looking for alternatives because new guardrails reduced their trust in the model for secure code generation and they want options for model choice, pricing, and tooling.",
+  "solutions": [
+    "Migrate to open-weight models via providers like OpenRouter and build/use an internal bot/harness to route requests.",
+    "Run 100% open-weight models locally/private and create a custom harness (e.g., a simple ~50-line Bash harness) to add needed features.",
+    "Use other hosted agent tools such as OpenAI Codex/Codex CLI, optionally with a flexible underlying model and enterprise-friendly workflow."
+  ],
+  "who": "developers and small teams using agentic coding assistants for secure code",
+  "idea": "A configurable agentic coding platform that supports pluggable backends (open-weight or hosted), includes secure-code guardrail tuning, and offers simple harness templates plus transparent pricing modes (subscription vs per-token).",
+  "pain_score": 1972
+}

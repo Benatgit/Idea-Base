@@ -1,0 +1,16 @@
+{
+  "id": "hn-51010557",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51010557",
+  "collected": "2026-12-22",
+  "category": "trust",
+  "problem": "Users and enterprises are concerned that increased guardrails and related restrictions from Anthropic may be harming ML research work and eroding trust, making it hard to retain customers.",
+  "solutions": [
+    "Give transparency and consistent guardrails so researchers can plan without silent behavior changes",
+    "Avoid over-restrictive actions and ensure restrictions don’t undermine core enterprise security and research needs",
+    "Offer alternative deployment options (e.g., local/offline or hosted endpoints with clear policies) to reduce friction and cost"
+  ],
+  "who": "enterprise users and ML researchers",
+  "idea": "A trust-and-transparency dashboard plus policy-managed model endpoints that clearly specify guardrail behavior and provide auditable exceptions for legitimate research and enterprise security needs.",
+  "pain_score": 70
+}

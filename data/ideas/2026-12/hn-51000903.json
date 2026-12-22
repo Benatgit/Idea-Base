@@ -1,0 +1,16 @@
+{
+  "id": "hn-51000903",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51000903",
+  "collected": "2026-12-22",
+  "category": "tools",
+  "problem": "Anthropic’s Opus 5.6 safeguards repeatedly block users who use Claude for legitimate family tree/genealogy research, forcing them to fall back to older or cheaper models.",
+  "solutions": [
+    "Switch back to an older model version (e.g., Opus 5.5).",
+    "Use a different/fallback model (cheaper plan or other model).",
+    "Try removing or avoiding DNA-related references/prompts that may trigger the guardrails."
+  ],
+  "who": "genealogy and family-history researchers using Claude models",
+  "idea": "A genealogy-focused mode or prompt template for family-tree research that allows record transcription, deduping, and historical analysis while clearly avoiding DNA/genetic topics that trigger safety filters.",
+  "pain_score": 1071
+}

@@ -1,0 +1,16 @@
+{
+  "id": "hn-50995816",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50995816",
+  "collected": "2026-12-22",
+  "category": "tools",
+  "problem": "Developers are looking for better source-code repository management than GitHub due to dissatisfaction with GitHub’s current developer experience and platform changes.",
+  "solutions": [
+    "Use Reticulum Git (rngit) and mirror repositories to GitHub for visibility.",
+    "Stick with GitHub as the common option.",
+    "Try Tangled for improved repository management with private repos and security features."
+  ],
+  "who": "hackers and developers who manage source code",
+  "idea": "A hosted or self-managed Git-compatible repository platform focused on a smoother developer experience, reliable private repos, and easy mirroring/visibility options.",
+  "pain_score": 11
+}

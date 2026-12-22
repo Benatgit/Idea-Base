@@ -1,0 +1,16 @@
+{
+  "id": "hn-51000157",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51000157",
+  "collected": "2026-12-22",
+  "category": "public policy",
+  "problem": "People are worried that optimistic AI post-singularity claims hide risks of human disempowerment and uncertainty about future security and rights.",
+  "solutions": [
+    "Rely on a company's actions rather than its PR claims when assessing likely impacts",
+    "Challenge overly naive economic predictions about humans becoming unnecessary",
+    "Focus discussion on ethical safeguards and human limits rather than purely technical timelines"
+  ],
+  "who": "technology observers and AI researchers",
+  "idea": "Create an independent, transparent “AI impact and rights risk” dashboard that tracks real-world operator actions and updates safeguards as systems advance.",
+  "pain_score": 21
+}

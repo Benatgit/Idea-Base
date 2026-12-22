@@ -1,0 +1,16 @@
+{
+  "id": "hn-51010756",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51010756",
+  "collected": "2026-12-22",
+  "category": "ai tools",
+  "problem": "People are trying to stop using Claude at work due to concerns about model refusals/anti-developer behavior but need practical alternatives and account/workflow options.",
+  "solutions": [
+    "Switch work to open-weight models via providers like Fireworks AI.",
+    "Use local models instead of hosted Claude for better speed, cost, and reliability.",
+    "Use tools like Herdr to keep multiple accounts/chats separate, or find workarounds if login simultaneously isn’t possible."
+  ],
+  "who": "developers and business teams using Claude for work",
+  "idea": "Create an enterprise chat-switching platform that supports multiple AI accounts reliably in parallel, with centralized policy controls and easy model-provider failover.",
+  "pain_score": 528
+}

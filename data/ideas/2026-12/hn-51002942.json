@@ -1,0 +1,16 @@
+{
+  "id": "hn-51002942",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51002942",
+  "collected": "2026-12-22",
+  "category": "knowledge management",
+  "problem": "Developers want a reliable way to persist AI chat transcripts alongside their code so they can be easily searched and reused later without vendor lock-in.",
+  "solutions": [
+    "Use a VS Code extension (e.g., Session Control) to automatically copy AI chats into a repo folder as JSON so they can be committed with the code.",
+    "Store transcripts centrally in an open-source searchable harness so chats don’t disappear and can be searched across time.",
+    "Ask the model to summarize chats and commit only the decision/tradeoff summaries to markdown files instead of full transcripts."
+  ],
+  "who": "software developers using AI coding assistants",
+  "idea": "A git-friendly “chat archival” tool that normalizes transcripts from multiple AI providers into structured files (plus optional summaries) and provides fast search and linkage to related commits.",
+  "pain_score": 22
+}

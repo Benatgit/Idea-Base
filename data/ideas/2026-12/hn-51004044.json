@@ -1,0 +1,16 @@
+{
+  "id": "hn-51004044",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51004044",
+  "collected": "2026-12-22",
+  "category": "content moderation",
+  "problem": "People feel the front page has become too dominated by AI discussions and want more variety without automatically filtering AI out.",
+  "solutions": [
+    "Use the existing “second chance pool” (SCP) to surface more non-AI topics on the front page.",
+    "Adjust story selection to improve the balance of front-page topics toward less AI-focused content.",
+    "Maintain the current front-page approach as a “vibe check,” rather than adding filtering."
+  ],
+  "who": "Hacker News users who want more topic variety",
+  "idea": "Add a rotating “non-AI variety” front page mode that leverages curated pools like SCP to balance topics while preserving community voting.",
+  "pain_score": 2240
+}

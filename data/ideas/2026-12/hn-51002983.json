@@ -1,0 +1,16 @@
+{
+  "id": "hn-51002983",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51002983",
+  "collected": "2026-12-22",
+  "category": "subscription churn",
+  "problem": "Users are canceling Anthropic subscriptions because the model’s safeguards and restrictions make it unusable for certain math, research, and security-related tasks and it does not make enough progress for ML development work.",
+  "solutions": [
+    "Switch to alternative providers/models that better handle open math and research tasks",
+    "Use locally available models or compute to avoid paying for restricted remote hosting",
+    "Rely on different model tiers or fallback to less-restricted versions when higher tiers downgrade"
+  ],
+  "who": "software engineers and researchers using LLMs for math, science, security reviews, and ML development",
+  "idea": "An LLM assistant that offers configurable policy levels (e.g., academic/open-math mode) and clearly surfaces which constraints will trigger, plus an enterprise verification option to unlock broader capabilities.",
+  "pain_score": 1900
+}

@@ -1,0 +1,16 @@
+{
+  "id": "hn-50994369",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50994369",
+  "collected": "2026-12-22",
+  "category": "ai policy",
+  "problem": "Researchers and developers are upset when major AI model providers restrict access to models needed for AI pre-training and research, raising concerns about fairness and knowledge access.",
+  "solutions": [
+    "Wait for an alternative model provider to arise that offers more open access to cutting-edge models.",
+    "Consider policy or corporate governance approaches (e.g., benefit corporation rules) that require broader public benefit alongside customer use.",
+    "Accept the business and safety rationale, but push for transparency and clearer access terms to reduce optics-driven resentment."
+  ],
+  "who": "AI researchers and developers",
+  "idea": "Create an AI model access marketplace or licensing framework that lets researchers use restricted models for defined pre-training workloads with transparent terms, auditability, and public-benefit safeguards.",
+  "pain_score": 15
+}

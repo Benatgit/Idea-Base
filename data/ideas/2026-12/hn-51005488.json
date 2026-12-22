@@ -1,0 +1,16 @@
+{
+  "id": "hn-51005488",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51005488",
+  "collected": "2026-12-22",
+  "category": "software development",
+  "problem": "Developers are questioning whether they can rely on AI agentic coding while still maintaining their own reasoning and enjoyment of writing code, especially for personal projects.",
+  "solutions": [
+    "Use LLMs for small PRs and verify everything yourself and with colleagues.",
+    "Use LLMs only as a research or assistant tool rather than letting them take over coding.",
+    "Keep doing hands-on personal tinkering to understand requirements and deepen code nuance."
+  ],
+  "who": "software developers",
+  "idea": "A developer assistant that generates candidate code but requires step-by-step human verification and interactive exploration so the LLM never replaces the programmer’s reasoning process.",
+  "pain_score": 126
+}

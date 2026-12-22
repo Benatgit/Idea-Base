@@ -1,0 +1,16 @@
+{
+  "id": "hn-50998615",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=50998615",
+  "collected": "2026-12-22",
+  "category": "ai safety",
+  "problem": "People are debating whether AI assistants should include guardrails to prevent them from helping with dangerous activities, and some users feel unclear or mistrustful about the motivations and tradeoffs.",
+  "solutions": [
+    "User-test model refusals with a free trial to see how guardrails behave in practice.",
+    "Be transparent about why guardrails exist and what they are intended to prevent.",
+    "Adopt an intermediate approach where guardrails are evaluated against realistic risk levels."
+  ],
+  "who": "AI users and developers discussing model safety policies",
+  "idea": "Create an open, testable guardrails evaluation dashboard where providers publish refusal/unsafe-action benchmarks and users can verify behavior across prompts.",
+  "pain_score": 13
+}

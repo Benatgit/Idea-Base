@@ -1,0 +1,16 @@
+{
+  "id": "hn-51010164",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51010164",
+  "collected": "2026-12-22",
+  "category": "healthcare",
+  "problem": "AI-assisted processing of doctor visit conversations can produce incorrect or sensitive medical record entries, such as wrong medications or dosages, which can harm future care.",
+  "solutions": [
+    "Carefully review all post-visit notes and report any inaccuracies immediately.",
+    "Ask whether the clinic uses AI/transcription for visit documentation.",
+    "In all-party consent areas, refuse consent to audio recording at the start of the appointment."
+  ],
+  "who": "patients and their families",
+  "idea": "A patient-facing verification tool that highlights AI-suggested changes to medical notes (medications, dosages, allergies) for real-time confirmation before they are added to the official record.",
+  "pain_score": 72
+}

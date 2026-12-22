@@ -1,0 +1,16 @@
+{
+  "id": "hn-51009796",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51009796",
+  "collected": "2026-12-22",
+  "category": "tools",
+  "problem": "People need an easy way to send a link from a phone to a computer.",
+  "solutions": [
+    "Use a QR code or QR-based transfer",
+    "Email the link to yourself",
+    "Use browser features like Firefox 'send this tab to device' or shared bookmarks across devices"
+  ],
+  "who": "people who frequently switch between phone and computer",
+  "idea": "A cross-device link-sharing app that instantly sends a link from phone to logged-in computer using QR fallback, browser integration, and background file/link transfer.",
+  "pain_score": 17
+}

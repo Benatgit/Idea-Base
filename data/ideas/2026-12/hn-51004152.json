@@ -1,0 +1,16 @@
+{
+  "id": "hn-51004152",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51004152",
+  "collected": "2026-12-22",
+  "category": "software development",
+  "problem": "An AI coding assistant repeatedly refuses to integrate or write code needed for a software project, disrupting development progress.",
+  "solutions": [
+    "Try a different tool/model (e.g., hand off the integration/completion to another assistant).",
+    "Use a workaround by resuming threads or running tasks through an alternate interface/tool that allows continuation.",
+    "Use alternative strategies for integration by prompting with different sub-problem framing."
+  ],
+  "who": "researchers and developers building software with AI coding assistants",
+  "idea": "A coding-integration assistant that can reliably accept and merge user-provided code while providing test/validation support without triggering overly broad refusal behaviors.",
+  "pain_score": 630
+}

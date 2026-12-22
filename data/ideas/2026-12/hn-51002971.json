@@ -1,0 +1,16 @@
+{
+  "id": "hn-51002971",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51002971",
+  "collected": "2026-12-22",
+  "category": "tools",
+  "problem": "Developers need to decide which agentic coding AI models to use going forward due to dissatisfaction or uncertainty about Anthropic options.",
+  "solutions": [
+    "Use self-hosted models or open-source APIs instead of relying on a single vendor",
+    "Switch to alternative hosted models like Amazon Ergo or Kimi via Kiro",
+    "Move to other providers such as OpenAI or Gemini depending on quotas and capabilities"
+  ],
+  "who": "agentic coding developers and side project builders",
+  "idea": "A model-routing platform that automatically selects the best agentic coding provider (or self-hosted option) based on cost, quota, latency, and task success rates.",
+  "pain_score": 12
+}

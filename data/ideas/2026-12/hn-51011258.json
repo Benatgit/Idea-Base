@@ -1,0 +1,16 @@
+{
+  "id": "hn-51011258",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51011258",
+  "collected": "2026-12-22",
+  "category": "infrastructure",
+  "problem": "X.com developer status page and related twimg/CDN endpoints appeared down or unreachable due to a client hold, causing uncertainty about service availability.",
+  "solutions": [
+    "Check whether the client hold on twimg.com has been lifted by DNS/WHOIS/RDAP sources.",
+    "Verify service availability from multiple third-party outage monitors.",
+    "Wait and re-check later since service restoration may provide no immediate additional value."
+  ],
+  "who": "developers and third-party integrations relying on X.com and its CDN endpoints",
+  "idea": "A lightweight monitoring and alerting service that continuously checks X.com developer status plus key CDN/DNS endpoints (e.g., twimg/abs.twimg.com) and reports real-time incidents with likely root causes like DNS holds.",
+  "pain_score": 38
+}
