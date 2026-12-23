@@ -1,0 +1,16 @@
+{
+  "id": "hn-51021634",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51021634",
+  "collected": "2026-12-23",
+  "category": "media attention",
+  "problem": "People feel the internet is harming attention and pushing them toward meaningless content, leading to a need to reclaim focus and enjoyment through reading physical or digital books.",
+  "solutions": [
+    "Use tools that convert book reading into a more distraction-free format (e.g., typing books).",
+    "Increase use of libraries and bookstores, including in-person reading.",
+    "Seek niche or less algorithm-driven content to reduce overload and regain meaning."
+  ],
+  "who": "general internet users who feel distracted or overwhelmed online",
+  "idea": "A distraction-free reading platform that curates and delivers “attention-first” books and guided reading sessions, optionally syncing with library/bookstore browsing data to promote offline reading habits.",
+  "pain_score": 48
+}

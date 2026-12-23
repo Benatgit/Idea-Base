@@ -1,0 +1,16 @@
+{
+  "id": "hn-51008888",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51008888",
+  "collected": "2026-12-23",
+  "category": "online community",
+  "problem": "HN users feel the current upvoting/frontpage promotion process on /newest is biased toward a small set of people and that many mundane submissions crowd the feed.",
+  "solutions": [
+    "Upvote genuinely interesting stories on /newest (and/or /submit) and avoid upvoting mundane posts.",
+    "Use HN's /pool as a curated second-chance backlog if the official front page isn't satisfying.",
+    "Use tools/apps that send notifications for stories matching your interests as they appear on /newest."
+  ],
+  "who": "HN users and frequent frontpage browsers",
+  "idea": "Create an HN feed recommendation tool that reduces selection bias by surfacing diverse top candidates from /newest and lets users set interest filters with notifications.",
+  "pain_score": 1213
+}

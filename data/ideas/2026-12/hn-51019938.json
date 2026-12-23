@@ -1,0 +1,16 @@
+{
+  "id": "hn-51019938",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51019938",
+  "collected": "2026-12-23",
+  "category": "tools",
+  "problem": "Users are experiencing frustration with Claude and similar tools blocking or degrading their ability to run intended workflows, test models, or complete tasks reliably.",
+  "solutions": [
+    "Switch to other providers/models such as OpenRouter or pi.dev",
+    "Explore open-weight models and local hosting (possibly with distributed inference)",
+    "Use different prompting/workflow strategies or tools (e.g., planning/baby-stepping protocols)"
+  ],
+  "who": "developers and power users building workflows with AI tools",
+  "idea": "Offer an AI tool that supports configurable 'no-friction' execution, including fuzzing/testing pipelines, configurable content/ID requirements, and reliable task completion with transparent logs.",
+  "pain_score": 2875
+}

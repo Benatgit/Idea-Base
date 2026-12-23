@@ -1,0 +1,16 @@
+{
+  "id": "hn-51020354",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51020354",
+  "collected": "2026-12-23",
+  "category": "ai governance",
+  "problem": "Concerns that AI safety and guardrails could increase centralization and remove user choice by controlling which AI models can mediate critical tasks like communication and payments.",
+  "solutions": [
+    "Keep humans in control by ensuring open access and verifiable governance over AI interfaces",
+    "Prefer open models and open-source foundations to avoid oppressive closed control layers",
+    "Use parental guidance/alignment as a model for training and constraints rather than distant regulators"
+  ],
+  "who": "people concerned about future AI control and user autonomy",
+  "idea": "Create a user-owned AI interface layer that can run multiple certified models locally or via transparent providers with user choice and audit logs for all mediation of messages and transactions.",
+  "pain_score": 1242
+}

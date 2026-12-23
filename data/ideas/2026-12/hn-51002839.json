@@ -1,0 +1,16 @@
+{
+  "id": "hn-51002839",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51002839",
+  "collected": "2026-12-23",
+  "category": "account access",
+  "problem": "An Instagram creator’s account was suddenly disabled without a clear reason and they cannot access the in-app appeal to get a human review.",
+  "solutions": [
+    "Check whether any automation or third-party tools were used and remove them.",
+    "Try Meta Verified or other Meta support channels to request a human review.",
+    "Submit an appeal when available and continue contacting support via multiple routes."
+  ],
+  "who": "social media creators and tech bloggers",
+  "idea": "A service that audits an Instagram account for policy- and automation-related risk factors and provides guided, multi-channel escalation to obtain a human review when appeals are unavailable.",
+  "pain_score": 17
+}

@@ -1,0 +1,16 @@
+{
+  "id": "hn-51020549",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51020549",
+  "collected": "2026-12-23",
+  "category": "email triage",
+  "problem": "People struggle to quickly triage large volumes of email and determine what needs urgent action versus what can be ignored, replied to later, or tracked as open loops.",
+  "solutions": [
+    "Use AI to categorize emails by importance and generate drafts/tasks, with reminder workflows for follow-ups.",
+    "Add richer visual filtering/prioritization beyond binary priority (e.g., multiple categories, star/flags, or other at-a-glance indicators).",
+    "Turn emails into short AI summaries and limit interactions to reply/forward while pushing low-importance mail to an archive-like folder."
+  ],
+  "who": "people with high email volume",
+  "idea": "Build an email inbox that summarizes each message, classifies it into actionable categories, and maintains a top-of-inbox drag-and-drop to-do list with AI-generated reply drafts and follow-up reminders.",
+  "pain_score": 34
+}

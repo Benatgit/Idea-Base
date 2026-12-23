@@ -1,0 +1,16 @@
+{
+  "id": "hn-51025030",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51025030",
+  "collected": "2026-12-23",
+  "category": "model access",
+  "problem": "Developers are upset that a model provider may restrict or cut off pretraining and other advanced use cases, forcing them to switch to competitors and raising concerns about future access and monetization shifts.",
+  "solutions": [
+    "Switch to competitor models that allow the restricted pretraining use cases.",
+    "Use the models for inference or build products with competitors instead of relying on unrestricted pretraining access.",
+    "Plan for vendors to move toward selling only internal products rather than serving external developers."
+  ],
+  "who": "AI developers and researchers using LLMs for pretraining and advanced training workflows",
+  "idea": "Create a contract-based LLM platform that clearly guarantees allowed training/pretraining rights for customers over a specified term and offers portable model access to reduce lock-in.",
+  "pain_score": 634
+}

@@ -1,0 +1,16 @@
+{
+  "id": "hn-51017485",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51017485",
+  "collected": "2026-12-23",
+  "category": "AI safety",
+  "problem": "People are concerned that major AI labs and leaders are being guided by questionable off-the-record practices and are deploying agent-based systems with insufficient oversight, making it hard to trust what’s true and safe.",
+  "solutions": [
+    "Provide clearer reporting and transparency about safety processes and human supervision for agent systems.",
+    "Evaluate and communicate what agent swarms are actually doing in constrained, well-guarded environments rather than assuming uncontrolled behavior.",
+    "Verify claims about hiring practices (e.g., astrologers/psychics) by confirming whether advisors are formal staff and what they influence."
+  ],
+  "who": "general technology observers and AI industry watchers",
+  "idea": "An AI governance and transparency platform that independently audits labs’ safety controls, human-in-the-loop procedures, and third-party advisory roles and publishes easy-to-verify reports.",
+  "pain_score": 323
+}

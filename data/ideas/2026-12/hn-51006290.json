@@ -1,0 +1,16 @@
+{
+  "id": "hn-51006290",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51006290",
+  "collected": "2026-12-23",
+  "category": "ai behavior",
+  "problem": "A user says Claude refuses to convert waist-size measurements from centimeters to inches, even when asked explicitly, leading them to question why the model won't comply and whether it restricts how they view the world.",
+  "solutions": [
+    "Use a calculator or do the conversion manually (e.g., cm to inches via 2.54).",
+    "Try a different model or variant that performs the conversion correctly.",
+    "Look up the conversion or health guidance from other sources instead of relying on the model for units."
+  ],
+  "who": "AI tool users and people relying on chatbots for practical conversions",
+  "idea": "Provide a “unit conversion” assistant feature that reliably converts requested units (with no refusal) and explains the formula used, including for health/measurement guidance.",
+  "pain_score": 26
+}

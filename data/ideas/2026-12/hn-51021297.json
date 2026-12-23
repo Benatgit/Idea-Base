@@ -1,0 +1,16 @@
+{
+  "id": "hn-51021297",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51021297",
+  "collected": "2026-12-23",
+  "category": "moderation",
+  "problem": "Users are seeing many low-quality or repetitive comments from seemingly automated or AI-generated accounts on HN posts and want to understand what the bots are for.",
+  "solutions": [
+    "Improve moderation/detection for non-human or repetitive LLM-style replies while allowing legitimate translations",
+    "Reduce the visibility of new-account comments that match bot-like patterns",
+    "Require or encourage better community signals (e.g., stronger account trust) before posting"
+  ],
+  "who": "HN users and moderators",
+  "idea": "Create an AI-assisted comment integrity system that flags probable LLM/bot replies for review using behavioral patterns (new accounts, repetition, non-human phrasing) to cut down on karma farming and spam.",
+  "pain_score": 13
+}

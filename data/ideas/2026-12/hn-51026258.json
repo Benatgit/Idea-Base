@@ -1,0 +1,15 @@
+{
+  "id": "hn-51026258",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51026258",
+  "collected": "2026-12-23",
+  "category": "safety",
+  "problem": "People are asking whether it's feasible to attempt nuclear fusion at home and what the cost and hardest challenges would be, given safety and energy-return concerns.",
+  "solutions": [
+    "Build a non-fusing display fusor-like setup that avoids the conditions that produce harmful radiation",
+    "Focus on theoretical research and safe alternatives rather than attempting neutron-producing fusion"
+  ],
+  "who": "hobbyists and aspiring experimenters",
+  "idea": "A safety-focused educational kit and guide for understanding fusion concepts using non-neutron-producing demonstrations plus clear risk assessment and compliance guidance.",
+  "pain_score": 8
+}

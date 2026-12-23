@@ -1,0 +1,16 @@
+{
+  "id": "hn-51016029",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51016029",
+  "collected": "2026-12-23",
+  "category": "inference",
+  "problem": "Remote startups need an affordable way to run self-hosted high-end inference servers without paying awkward or expensive colo costs or relying on unreliable home setups.",
+  "solutions": [
+    "Run the servers in a team member’s home/garage with adequate cooling and power, ideally with solar/battery support",
+    "Use business-grade ISP options with multiple provider redundancy and some environment hardening",
+    "Pay specialized setup/co-location services to handle the deployment and cooling/environment configuration"
+  ],
+  "who": "remote startup teams and small companies running self-hosted inference",
+  "idea": "Offer a “managed inference closet” service that bundles validated cooling/power/monitoring, rack-friendly hardware installation, and network setup tailored to non-datacenter locations.",
+  "pain_score": 17
+}

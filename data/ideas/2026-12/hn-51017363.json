@@ -1,0 +1,16 @@
+{
+  "id": "hn-51017363",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51017363",
+  "collected": "2026-12-23",
+  "category": "education",
+  "problem": "Computer science professors are struggling to adapt teaching and assessments because widespread AI use is making it harder to assign and evaluate student work, and universities’ value proposition is declining.",
+  "solutions": [
+    "Adapt coursework to emphasize computational thinking, design, and core CS concepts rather than AI-bypassable assignments",
+    "Change assessment methods so graded take-home work is replaced or redesigned to reduce AI cheating",
+    "Shift course content back toward fundamentals like logic, algorithms, and architecture (with more selective AI/ML coverage)"
+  ],
+  "who": "CS professors and university instructors",
+  "idea": "Create an AI-aware assessment platform that generates and evaluates in-class, process-oriented tasks (with plagiarism/AI-detection and verification) tailored to CS core outcomes.",
+  "pain_score": 125
+}

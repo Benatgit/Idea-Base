@@ -1,0 +1,16 @@
+{
+  "id": "hn-51020507",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51020507",
+  "collected": "2026-12-23",
+  "category": "innovation",
+  "problem": "The poster is questioning whether their AI-generated idea and potential invention has any real economic or practical value without the resources to defend patents or profit.",
+  "solutions": [
+    "Pursue the idea for curiosity and social/community exploration rather than purely economic value.",
+    "Build a community around exploring connections from favorite songs, potentially leading to friends or engagement.",
+    "Treat recording prior work (e.g., blockchain) as documentation rather than relying on expensive patent defense."
+  ],
+  "who": "independent creators and AI experimenters",
+  "idea": "A platform that helps creators publish and collaborate on AI-generated concept/song ideas with lightweight prior-art and community discovery, plus optional monetization paths that don't require patent defense.",
+  "pain_score": 12
+}

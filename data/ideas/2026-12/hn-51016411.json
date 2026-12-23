@@ -1,0 +1,16 @@
+{
+  "id": "hn-51016411",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51016411",
+  "collected": "2026-12-23",
+  "category": "privacy",
+  "problem": "People are concerned that Cloudflare changed its policy about not training on customer data and are unsure what data it may now be training on.",
+  "solutions": [
+    "Clearly publish updated documentation specifying what (if any) customer data is used to train or fine-tune models.",
+    "Offer opt-out or configurable controls for customers who want to prevent training/fine-tuning on their traffic.",
+    "Use hosting alternatives that match stricter data-training and privacy commitments for static assets and SPA hosting."
+  ],
+  "who": "website owners and developers using Cloudflare",
+  "idea": "A privacy-first hosting/edge service that provides transparent, contract-backed guarantees and real-time reporting on whether customer traffic is used for any AI training.",
+  "pain_score": 996
+}

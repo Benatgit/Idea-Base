@@ -1,0 +1,16 @@
+{
+  "id": "hn-51025085",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51025085",
+  "collected": "2026-12-23",
+  "category": "ai policy",
+  "problem": "A tool maintainer is getting OpenAI session prompt rejections and unauthorized errors due to cybersecurity policy flagging, preventing continued use and prompting uncertainty about the correct path forward.",
+  "solutions": [
+    "Switch to local/open-weight models on commodity hardware to avoid censoring and policy blocks.",
+    "Use alternative hosted models (e.g., Gemini) and/or compare multiple providers to find one that works.",
+    "Use local cybersecurity-focused models and audit the system piece by piece."
+  ],
+  "who": "tool maintainers and developers using hosted LLM APIs for cybersecurity-related workloads",
+  "idea": "Offer an AI-access layer that routes requests to compliant local or third-party models after policy-risk checks, with automatic fallback when prompts are rejected or accounts are unauthorized.",
+  "pain_score": 245
+}

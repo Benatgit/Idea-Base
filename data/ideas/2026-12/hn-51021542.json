@@ -1,0 +1,16 @@
+{
+  "id": "hn-51021542",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51021542",
+  "collected": "2026-12-23",
+  "category": "ai tools",
+  "problem": "People want to know whether DeepSeek harness is reliable and worth using long-term compared with other LLM harnesses.",
+  "solutions": [
+    "Use DeepSeek harness daily and evaluate tool features like read/write/edit and glob tools for efficiency.",
+    "Run it alongside Incus containers to improve speed and enable flexible experimentation.",
+    "Consider alternative harnesses that support non-OpenAI/Anthropic models if DeepSeek harness doesn’t meet needs."
+  ],
+  "who": "developers and AI experimenters who use LLM harnesses for coding and local model workflows",
+  "idea": "A comparative “LLM harness” dashboard that benchmarks harness features (tooling, restrictions/refusals, performance, container support) across DeepSeek harness and competitors for long-term suitability.",
+  "pain_score": 368
+}
