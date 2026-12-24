@@ -1,0 +1,16 @@
+{
+  "id": "hn-51027707",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51027707",
+  "collected": "2026-12-24",
+  "category": "customer support",
+  "problem": "Even with trusted access, some models refuse or stop when they detect cryptography-related content, preventing users from completing authorized CTF/security analysis.",
+  "solutions": [
+    "Adjust safeguards so cryptography/CTF binaries (e.g., XOR challenges) aren’t incorrectly flagged or stopped when analysis is clearly for authorized work.",
+    "Improve calibration/classifiers to reduce overrefusals while preserving legitimate cybersecurity risk protections.",
+    "Train or distribute alternative models that allow broader security/cryptography analysis (e.g., community-run or open models)."
+  ],
+  "who": "CTF players and security researchers using AI tools",
+  "idea": "Offer a dedicated 'CTF/authorized security analysis mode' that reliably permits cryptography reasoning and binary analysis for users with verified authorization while keeping safeguards for real misuse.",
+  "pain_score": 1002
+}

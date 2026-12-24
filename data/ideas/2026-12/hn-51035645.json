@@ -1,0 +1,16 @@
+{
+  "id": "hn-51035645",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51035645",
+  "collected": "2026-12-24",
+  "category": "ai policy",
+  "problem": "People feel growing backlash and frustration toward Anthropic because perceived restrictions and media controversies are limiting what the models can do and sparking calls for boycotts.",
+  "solutions": [
+    "Reduce and clarify model restrictions so legitimate research and security requests are not denied",
+    "Provide transparent policy explanations for what tasks are blocked and why",
+    "Users can shift to alternatives like Anthropic tools (e.g., Claude Code) or other model providers"
+  ],
+  "who": "AI users, researchers, and hobby coders",
+  "idea": "An AI access and policy transparency dashboard that explains allowed/blocked capabilities in real time and offers an appeal path for denied legitimate requests.",
+  "pain_score": 17
+}

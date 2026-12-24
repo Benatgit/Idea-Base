@@ -1,0 +1,16 @@
+{
+  "id": "hn-51031764",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51031764",
+  "collected": "2026-12-24",
+  "category": "security",
+  "problem": "People are unsure where to run AI agents (sandbox vs host) and are concerned they could become rogue or be exploited via prompt injection or insufficient permissions.",
+  "solutions": [
+    "Run agents inside a sandbox (e.g., container or dedicated sandbox tool) to restrict host access.",
+    "Use strict validation and give the agent only small, tightly controlled tasks.",
+    "Isolate agents by running them in Docker/a separate machine or subnet with minimal permissions and separate identity."
+  ],
+  "who": "AI agent users and developers",
+  "idea": "A hosted/local “agent isolation manager” that automatically runs agents in hardened sandboxes/containers, manages permissions per action, and blocks or audits any unsafe command execution.",
+  "pain_score": 23
+}

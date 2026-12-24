@@ -1,0 +1,16 @@
+{
+  "id": "hn-51028081",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51028081",
+  "collected": "2026-12-24",
+  "category": "productivity",
+  "problem": "People using agentic/AI-assisted coding struggle to stay mentally stable and retain context because they forget what they did and feel drained by not fully understanding the work.",
+  "solutions": [
+    "Maintain human-led planning/checklists so the next steps are clear and you can track what happened without relying on the agent’s memory.",
+    "Address 'comprehension debt' by using human intuition to understand the gaps and reduce uncertainty rather than only trusting AI summaries.",
+    "Limit AI to review and unblocking (and do code by hand for higher-stakes work) while using unit tests you define to keep comprehension and confidence."
+  ],
+  "who": "software engineers using agentic/AI-assisted coding",
+  "idea": "A coding companion that automatically maintains an always-up-to-date human-readable 'work journal' (decisions, rationale, diffs, and next steps) and prompts the user to confirm understanding at each step before moving on.",
+  "pain_score": 113
+}

@@ -1,0 +1,16 @@
+{
+  "id": "hn-51031084",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51031084",
+  "collected": "2026-12-24",
+  "category": "marketing",
+  "problem": "Side-project and open-source developers struggle to promote their projects from zero, especially achieving organic growth in search and social channels and finding cost-effective marketing tactics.",
+  "solutions": [
+    "Spend time creating awareness even for small target groups and engage in technical discussions on communities like Reddit",
+    "Build the community yourself around the product (e.g., guides, FAQs, sales pages, low-friction onboarding, and videos to explain the idea fast)",
+    "Use targeted paid ads more effectively (e.g., prioritize Meta over Reddit ads) while focusing on community building"
+  ],
+  "who": "side-project and open-source developers",
+  "idea": "A promotion toolkit/service that helps small technical teams launch organic and community-driven growth campaigns (guides, onboarding pages, content templates, and targeting advice) with lightweight analytics to measure adoption.",
+  "pain_score": 26
+}

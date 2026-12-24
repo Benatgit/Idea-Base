@@ -1,0 +1,16 @@
+{
+  "id": "hn-51031812",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51031812",
+  "collected": "2026-12-24",
+  "category": "customer support",
+  "problem": "A VPS provider’s server was down for days with no support response while the customer was still billed and the instance couldn’t be accessed due to DHCP/IPv4 issues.",
+  "solutions": [
+    "Open support tickets and follow up until a human response is received",
+    "Switch providers or migrate away from the service when reliability/support is poor",
+    "Wait for network engineers to resolve DHCP/IPv4 issues after reported outages"
+  ],
+  "who": "small business and developers running production servers on VPS hosting providers",
+  "idea": "Offer a monitoring-and-escalation service for cloud/VPS customers that detects outages (e.g., DHCP/IPv4 failures), pauses billing when possible, and auto-escalates to provider support with evidence and priority routing.",
+  "pain_score": 492
+}

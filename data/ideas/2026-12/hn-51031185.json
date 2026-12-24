@@ -1,0 +1,16 @@
+{
+  "id": "hn-51031185",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51031185",
+  "collected": "2026-12-24",
+  "category": "social media",
+  "problem": "People struggle to engage meaningfully on social media because posting can feel unrewarding or lead to zero interaction, downvotes, or shadowbanning.",
+  "solutions": [
+    "Build a posting habit on a platform like Mastodon to find real interaction over time.",
+    "Take a break from browsing and do something offline instead of endlessly scrolling.",
+    "Adjust what and how you share, since some users report getting either no replies or negative moderation outcomes."
+  ],
+  "who": "social media users who mainly lurk",
+  "idea": "An engagement assistant that helps users craft posts for each platform and monitors reply/downvote patterns to suggest timing, formats, and communities to improve meaningful interaction while avoiding moderation triggers.",
+  "pain_score": 17
+}

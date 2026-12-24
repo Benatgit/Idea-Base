@@ -1,0 +1,16 @@
+{
+  "id": "hn-51028704",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51028704",
+  "collected": "2026-12-24",
+  "category": "education",
+  "problem": "People want book (or similar) recommendations where each page delivers substantial understanding and teaches concepts quickly, ideally noting how much prior knowledge is required.",
+  "solutions": [
+    "3Blue1Brown’s video “The hardest problem to the hardest test” for highly impactful explanation",
+    "“Probability Theory: The Logic of Science” for making probability and statistics finally click",
+    "“Central Banking 101” to learn the mechanics of monetary policy and money creation in a short, focused way"
+  ],
+  "who": "readers and learners looking for dense, high-impact learning materials",
+  "idea": "A curated guide app/library that recommends “high-signal” books and lessons (with estimated prerequisite knowledge and page-by-page learning value ratings).",
+  "pain_score": 1077
+}

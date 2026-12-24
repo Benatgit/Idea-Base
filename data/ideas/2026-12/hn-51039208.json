@@ -1,0 +1,16 @@
+{
+  "id": "hn-51039208",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51039208",
+  "collected": "2026-12-24",
+  "category": "finance",
+  "problem": "A person is trying to decide whether leasing a high-end Apple Studio Mac for local AI compute is financially and practically the best option compared to alternatives like cloud or subscriptions.",
+  "solutions": [
+    "Run the numbers based on your exact workload and compute the effective 'dollars per agent' (including limits like memory bandwidth and electricity) before choosing the lease.",
+    "Compare the total cost of ownership versus buying cloud tokens, noting that local inference can take years to break even and may be slower than cloud access.",
+    "If upgrading memory/storage, verify that the upgrade meaningfully improves your target parallel model/context use cases; otherwise choose a configuration that matches constraints."
+  ],
+  "who": "people considering local AI hardware leases for agentic workloads",
+  "idea": "A calculator and decision service that estimates total cost of ownership and throughput for specific local AI workloads (models, context length, concurrency) versus cloud token pricing, including electricity and break-even time.",
+  "pain_score": 323
+}

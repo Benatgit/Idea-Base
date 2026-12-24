@@ -1,0 +1,16 @@
+{
+  "id": "hn-51018893",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51018893",
+  "collected": "2026-12-24",
+  "category": "experimentation",
+  "problem": "Retailers and restaurants want to run A/B-style experiments in physical stores but can't cleanly split customers into two randomized groups, so they struggle to design and interpret tests.",
+  "solutions": [
+    "Run experiments using different locations/regions for variants (A vs B) and normalize for differences in customer catchments.",
+    "Use observational-data methods (e.g., regression models) to estimate treatment effects while accounting for other measured variables.",
+    "Do store-level experimentation using differences in store traffic conditions or targeted demographics (e.g., tailored printed media by audience profile)."
+  ],
+  "who": "retailers and restaurant operators",
+  "idea": "A service that helps physical retailers design quasi-experiments (location/region testing and observational analytics) with dashboards that estimate causal impact while controlling for store-traffic and demographic confounders.",
+  "pain_score": 43
+}

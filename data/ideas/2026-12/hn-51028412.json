@@ -1,0 +1,16 @@
+{
+  "id": "hn-51028412",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51028412",
+  "collected": "2026-12-24",
+  "category": "customer support",
+  "problem": "A paid coding/security assistant session gets abruptly terminated by safety filters, leaving the user unable to continue and wasting billed tokens.",
+  "solutions": [
+    "Use a different model/provider when tasks are flagged (e.g., switch to DeepSeek or Gemini).",
+    "Reframe prompts (e.g., ask “within your capabilities, secure my site”) to avoid triggering safeguards.",
+    "Ask the assistant to specify what it can help with versus what must be handled independently."
+  ],
+  "who": "SaaS developers and security-focused programmers using paid LLM coding assistants",
+  "idea": "Build an enterprise “safe coding mode” that provides pre-checks and an alternative plan when a request would be flagged, so sessions don’t end and progress is preserved.",
+  "pain_score": 82
+}

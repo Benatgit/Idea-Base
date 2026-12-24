@@ -1,0 +1,16 @@
+{
+  "id": "hn-51026150",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51026150",
+  "collected": "2026-12-24",
+  "category": "performance",
+  "problem": "People are experiencing slow or inconsistent performance in real-world software like self-checkout kiosks and some SaaS/banking systems, and aren’t sure if systems are getting faster overall.",
+  "solutions": [
+    "Reduce unnecessary layers in the software stack to improve performance",
+    "Optimize and update kiosk and UI software to modern standards",
+    "Prioritize usability and performance over security-only or minimal UI changes"
+  ],
+  "who": "everyday users and shoppers",
+  "idea": "A real-time 'software performance' watchdog app that benchmarks common public kiosks and SaaS flows (e.g., checkout, settings pages, banking screens) and reports latency regressions so companies can target fixes.",
+  "pain_score": 11
+}
