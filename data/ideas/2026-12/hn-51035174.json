@@ -1,0 +1,16 @@
+{
+  "id": "hn-51035174",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51035174",
+  "collected": "2026-12-25",
+  "category": "employment",
+  "problem": "A junior developer lost their job and has been struggling financially while not having enough experience to find another role, leading to severe uncertainty and discouragement.",
+  "solutions": [
+    "Volunteer or do unpaid projects to demonstrate continued dedication and learning for the CV.",
+    "Attend dev meetups, talks, hackathons, and network to get referrals for new job opportunities.",
+    "Leverage friends and family for support and potential introductions/referrals."
+  ],
+  "who": "junior software developers who get laid off or struggle to find their next job",
+  "idea": "Create a job-referral and portfolio-accelerator platform that pairs unemployed junior devs with local meetups/hackathons, offers structured volunteer project templates, and connects them to recruiters for experience-building and faster hiring.",
+  "pain_score": 50
+}

@@ -1,0 +1,16 @@
+{
+  "id": "hn-51050386",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51050386",
+  "collected": "2026-12-25",
+  "category": "cybersecurity",
+  "problem": "People are worried about increasing cyberattacks and data breaches and want to know what practical steps to take to reduce exposure and prevent account compromise.",
+  "solutions": [
+    "Use a password manager with unique passwords per account and enable strong 2FA (preferably FIDO2/passwordless over SMS).",
+    "Create different email addresses/aliases for each account and avoid tying logins to centralized identity providers when possible.",
+    "Reduce stored data and attack surface by closing unused accounts/services, limiting sensitive info, and keeping backups with critical data moved to offline/air-gapped storage."
+  ],
+  "who": "general internet users and account holders",
+  "idea": "A privacy-and-breach-hardening service that audits online accounts, removes unused services, sets up per-site email aliases, enforces 2FA (FIDO2), and generates a step-by-step hardening plan with ongoing monitoring.",
+  "pain_score": 153
+}

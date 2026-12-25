@@ -1,0 +1,16 @@
+{
+  "id": "hn-51048140",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51048140",
+  "collected": "2026-12-25",
+  "category": "software engineering",
+  "problem": "Teams struggle to rewrite large legacy codebases with AI while ensuring functional parity and avoiding hidden dependencies and bugs.",
+  "solutions": [
+    "Use a structured plan that defines target architecture and language per component, then execute in multiple tasks rather than one AI session",
+    "Adopt parity/A-B testing approaches where the new version is tested alongside the old one to catch regressions",
+    "Ensure you provide enough information beyond UI screenshots by documenting architecture and business logic so hidden dependencies are captured"
+  ],
+  "who": "teams and developers maintaining or modernizing legacy applications",
+  "idea": "Build an AI-assisted legacy migration tool that generates a component-by-component rewrite plan, builds required dependency models from code/diagrams/docs, and runs automated parity/regression tests to verify behavior matches the original.",
+  "pain_score": 28
+}

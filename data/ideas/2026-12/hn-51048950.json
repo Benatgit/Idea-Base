@@ -1,0 +1,16 @@
+{
+  "id": "hn-51048950",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51048950",
+  "collected": "2026-12-25",
+  "category": "data loss",
+  "problem": "A free Bitbucket user’s old repositories and workspace were permanently deleted after being flagged as dormant without clear, actionable warning or reliable support.",
+  "solutions": [
+    "Keep critical code/data in a 3-2-1 backup setup outside the platform",
+    "Set a reminder or automation to re-activate/use free workspaces periodically to avoid being flagged as dormant",
+    "Contact Atlassian promptly and rely on any cleanup-notice emails, but prepare for support to be unhelpful"
+  ],
+  "who": "hobbyists and small developers using free Bitbucket workspaces",
+  "idea": "A backup/sync service that automatically mirrors Bitbucket repositories to external storage and alerts users when a workspace is at risk of deletion due to inactivity.",
+  "pain_score": 229
+}

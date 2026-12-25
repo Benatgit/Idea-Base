@@ -1,0 +1,16 @@
+{
+  "id": "hn-51052236",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51052236",
+  "collected": "2026-12-25",
+  "category": "file transfer",
+  "problem": "Someone needs a fast, easy way to transfer a large 200 GB game file to another party.",
+  "solutions": [
+    "Use rsync",
+    "Use BitTorrent-based transfer tools",
+    "Use a dedicated file transfer web service (e.g., postbarge/toffee-share alternatives)"
+  ],
+  "who": "people transferring large game files",
+  "idea": "A cloudless, web-based large-file transfer service that optimizes for speed (parallel/chunked transfer) and supports resumable downloads.",
+  "pain_score": 9
+}

@@ -1,0 +1,16 @@
+{
+  "id": "hn-51050528",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51050528",
+  "collected": "2026-12-25",
+  "category": "privacy",
+  "problem": "Users are unsure whether opting out of data use still allows a model provider to use their traces for research or RL environment building.",
+  "solutions": [
+    "Provide clear, verifiable documentation or technical guarantees on how opted-out traces are handled and excluded from RL/research pipelines.",
+    "Publish transparency metrics about data retention, redaction, and downstream usage for opted-out versus opted-in data.",
+    "Use contracts or auditing to ensure third-party or internal systems (agent swarms) cannot access opted-out traces for model improvement."
+  ],
+  "who": "AI product users and customers of model providers",
+  "idea": "Offer an auditable data-use mode (with cryptographic or policy-enforced controls) that guarantees opted-out traces are never used for RL/research, plus public transparency reports.",
+  "pain_score": 388
+}

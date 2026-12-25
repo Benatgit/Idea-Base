@@ -1,0 +1,19 @@
+{
+  "id": "hn-51044418",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51044418",
+  "collected": "2026-12-25",
+  "category": "security",
+  "problem": "People want to prevent AI systems that generate and output executable code from escaping or compromising systems when that code is run.",
+  "solutions": [
+    "Use sandboxing to isolate AI-generated code execution.",
+    "Rely on the idea that the AI can’t free itself without humans giving it knowledge/commands to do so.",
+    "Apply trust and supply-chain/security approaches (e.g., addressing 'trusting trust' risks) to avoid recursive compromise."
+  ],
+  "who": [
+    "AI developers",
+    "software teams running AI-generated code"
+  ],
+  "idea": "A 'safe code execution' platform that automatically sandboxes, audits, and tests AI-generated code with provenance checks before allowing it to run in production.",
+  "pain_score": 23
+}

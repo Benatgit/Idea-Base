@@ -1,0 +1,16 @@
+{
+  "id": "hn-51040177",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51040177",
+  "collected": "2026-12-25",
+  "category": "copyright",
+  "problem": "People are debating how to charge AI companies for using copyrighted content and whether they should pay ongoing per-use fees for training and updates.",
+  "solutions": [
+    "Implement a per-use subscription/royalty system where AI pays for each content consumption during training and updates.",
+    "Recognize that this is already effectively untracked since models can’t identify which sources contributed to outputs, making enforcement frameworks hard.",
+    "Use standard “royalties” licensing to compensate creators."
+  ],
+  "who": "content creators, publishers, and AI researchers/companies",
+  "idea": "Create an AI content licensing and royalty-tracking marketplace where data providers register works and AI vendors pay per-license/per-use automatically during training and model updates.",
+  "pain_score": 27
+}

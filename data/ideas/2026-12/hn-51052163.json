@@ -1,0 +1,16 @@
+{
+  "id": "hn-51052163",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51052163",
+  "collected": "2026-12-25",
+  "category": "cybersecurity",
+  "problem": "AI is increasing the speed and frequency of cyberattacks that still rely on familiar tactics like phishing and weak or leaked passwords, putting businesses and consumers at risk.",
+  "solutions": [
+    "Use multi-factor authentication",
+    "Use password generators and strengthen password practices",
+    "Keep software and systems up to date"
+  ],
+  "who": "businesses, retirement account holders, and IT users",
+  "idea": "Offer an AI-driven security assistant that detects phishing and account-takeover risk in real time and guides users through MFA and patching steps.",
+  "pain_score": 12
+}

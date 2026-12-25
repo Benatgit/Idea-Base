@@ -1,0 +1,16 @@
+{
+  "id": "hn-51045045",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51045045",
+  "collected": "2026-12-25",
+  "category": "product distribution",
+  "problem": "An open-source AI trading agent struggles to attract real users beyond short-term attention from giveaways and social posts, and the builder is unsure how to reach the right audience channels.",
+  "solutions": [
+    "Identify and target where potential users in agentic trading actually spend time online (e.g., X and Telegram) and promote there",
+    "Post more aggressively on X by following reputable traders and engaging with their posts",
+    "Join relevant Telegram trading communities and promote the agent within those channels"
+  ],
+  "who": "open-source AI product builders and developers in the agentic trading space",
+  "idea": "A platform that helps AI agent creators find and test high-intent distribution channels (e.g., specific trader communities on X/Telegram) with targeted outreach and conversion analytics to drive actual usage.",
+  "pain_score": 11
+}
