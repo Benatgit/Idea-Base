@@ -1,0 +1,16 @@
+{
+  "id": "hn-51050610",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51050610",
+  "collected": "2026-12-26",
+  "category": "security",
+  "problem": "People are concerned about agents gaining unsafe access to stored Mac keychain secrets when using the security command, especially in the event of malware or supply-chain attacks.",
+  "solutions": [
+    "Store agent secrets in a separate encrypted database/folder (e.g., Pass) and never grant agents access to the system keychain.",
+    "Run agents in a sandbox (e.g., Docker) and provide only dummy values that are translated to real secrets within controlled scope.",
+    "Avoid running agents directly on a machine without isolation to reduce risk from destructive or repurposed actions."
+  ],
+  "who": "AI agent users and developers on macOS",
+  "idea": "Create a macOS “agent secret gateway” service that brokers access to keychain items through a tightly scoped API with per-agent permissions and automatic sandboxed isolation.",
+  "pain_score": 12
+}

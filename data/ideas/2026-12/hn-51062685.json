@@ -1,0 +1,16 @@
+{
+  "id": "hn-51062685",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51062685",
+  "collected": "2026-12-26",
+  "category": "product development",
+  "problem": "Founders are unsure whether the Lean Startup MVP-and-feedback approach still works for building AI/LLM products in 2026 and what approach to use instead.",
+  "solutions": [
+    "Build an MVP and test it with customers, but stop spending quickly if it isn't working",
+    "Treat MVP standards as higher than before and validate more rigorously",
+    "Proceed with execution to find out since there may not be an alternative playbook"
+  ],
+  "who": "startup founders and product builders",
+  "idea": "An AI-product validation platform that helps teams design smaller MVP experiments, recruit target users, and measure learning velocity to decide quickly whether to pivot or scale.",
+  "pain_score": 12
+}

@@ -1,0 +1,16 @@
+{
+  "id": "hn-51061881",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51061881",
+  "collected": "2026-12-26",
+  "category": "software adoption",
+  "problem": "Software is being built in huge volume but few people install or use it due to lack of direction, incomplete quality, and limited maintenance.",
+  "solutions": [
+    "Provide a multiple-choice way for users/tokens to direct tasks toward outcomes and let larger orgs define priorities.",
+    "Focus on delivering the complete, reliable “happy path” with follow-up bug fixes and developer ownership.",
+    "Emphasize security as a core requirement for AI-generated software to reduce supply-chain risk."
+  ],
+  "who": "niche community builders and software developers",
+  "idea": "An “AI-to-adoption” coordination platform that curates vetted use-cases, assigns maintainable tasks to builders, enforces completion/QA and ongoing bug-fix commitments, and ships installable packages with clear user goals.",
+  "pain_score": 1055
+}

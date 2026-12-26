@@ -1,0 +1,16 @@
+{
+  "id": "hn-51060903",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51060903",
+  "collected": "2026-12-26",
+  "category": "AI reliability",
+  "problem": "People are concerned that AI models often produce confident answers that may be ungrounded or incorrect instead of admitting uncertainty.",
+  "solutions": [
+    "Prompt models to explicitly acknowledge uncertainty (e.g., request 'I don't know' or cite open questions).",
+    "Test frontier models with specific prompts to identify failure cases and quantify how often they hallucinate.",
+    "Design human and workplace communication so users can express 'I don't know' and require research/timelines for honest answers."
+  ],
+  "who": "AI users and developers",
+  "idea": "Build an AI assistant mode that detects low-confidence outputs and automatically responds with 'I don't know' plus a list of what it needs to verify.",
+  "pain_score": 239
+}

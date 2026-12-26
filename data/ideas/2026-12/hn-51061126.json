@@ -1,0 +1,16 @@
+{
+  "id": "hn-51061126",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51061126",
+  "collected": "2026-12-26",
+  "category": "cybersecurity",
+  "problem": "People are trying to understand why traditional phone networks have not seen major public compromises despite widespread hacking of other systems.",
+  "solutions": [
+    "Assume telecom networks may already be compromised at the state level and focus on mitigation and detection.",
+    "Study known large-scale telecom threats (e.g., Salt Typhoon) to understand the threat model.",
+    "Rely on telecom security hardening and government cyber support for critical infrastructure."
+  ],
+  "who": "general public and security-minded readers",
+  "idea": "A public-facing risk and transparency dashboard that explains the current telecom threat landscape, likely impact types (eavesdropping vs disruption), and mitigation guidance for users and operators.",
+  "pain_score": 290
+}

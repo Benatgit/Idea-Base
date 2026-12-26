@@ -1,0 +1,16 @@
+{
+  "id": "hn-51063238",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51063238",
+  "collected": "2026-12-26",
+  "category": "software engineering",
+  "problem": "Programmers and managers debate whether teams should stop reading code and instead rely on LLM summaries, but many worry this reduces the ability to reason about software behavior and teach/review work effectively.",
+  "solutions": [
+    "Use AI to summarize code into flowcharts when debugging is not required, but read code for high-confidence reasoning and bug investigation.",
+    "Maintain code review and training by having humans inspect or validate outputs rather than fully delegating decisions to LLMs.",
+    "Rely on AI assistants for faster interpretation while preserving practices that ensure the team can reason about runtime behavior from source."
+  ],
+  "who": "software developers and tech leads managing production systems",
+  "idea": "Build an AI code-assistant that produces verified summaries tied to specific code paths and flags areas where behavior cannot be confidently inferred without reading the source.",
+  "pain_score": 105
+}

@@ -1,0 +1,16 @@
+{
+  "id": "hn-51053043",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51053043",
+  "collected": "2026-12-26",
+  "category": "tools",
+  "problem": "Users with leftover tokens from LLM subscriptions want practical ways to spend unused credits effectively when they lack time or motivation for new projects.",
+  "solutions": [
+    "Use the remaining tokens to formally verify software (create specs and proofs to prevent crashes and undefined behavior).",
+    "Set up proactive personal AI agents (via tools like OpenClaw/Hermes/AgentOS) with scheduled tasks to review and update repos, security scan, and PRs.",
+    "Automate review and cleanup of local configuration files and project docs, including checking for stale or incorrect config entries."
+  ],
+  "who": "developers and power users with LLM subscriptions",
+  "idea": "A subscription-aware “token optimizer” service that suggests and runs safe, reusable workflows (config audits, doc updates, automated repo/security review, and verification tasks) based on the user’s codebase and interests.",
+  "pain_score": 94
+}

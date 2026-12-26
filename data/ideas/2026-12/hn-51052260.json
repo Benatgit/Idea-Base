@@ -1,0 +1,16 @@
+{
+  "id": "hn-51052260",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51052260",
+  "collected": "2026-12-26",
+  "category": "code review",
+  "problem": "Teams are struggling to keep up with code reviews when AI generates many changes, making manual line-by-line review exhausting and hard to maintain.",
+  "solutions": [
+    "Only fully review sensitive areas (security/auth/billing) and leave other changes as drafts or require human confirmation",
+    "Use an additional AI/code-review agent to review generated code and output a structured report",
+    "Skim for key assumptions and use automated CI checks to catch code smells and leaking abstractions"
+  ],
+  "who": "software developers and teams using AI-assisted programming",
+  "idea": "A workflow tool that routes AI-generated PRs into different review tiers, automatically runs AI-assisted audits for code smells and security risks, and produces a short checklist-driven report for human approval.",
+  "pain_score": 17
+}

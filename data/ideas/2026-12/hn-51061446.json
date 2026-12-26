@@ -1,0 +1,16 @@
+{
+  "id": "hn-51061446",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51061446",
+  "collected": "2026-12-26",
+  "category": "tools",
+  "problem": "Online retailers block AI/LLM access, preventing users from getting automated shopping recommendations using links to those sites.",
+  "solutions": [
+    "Allow or whitelist trusted AI user-agents for read-only access to product pages.",
+    "Use alternative data sources/APIs (e.g., price/product feeds) instead of scraping retailer pages.",
+    "Improve bot filtering to reduce false blocks and focus on abusive traffic."
+  ],
+  "who": "developers and users trying to use LLMs for online shopping recommendations",
+  "idea": "A shopping assistant that uses retailer-approved product feeds or partner APIs to fetch product data and prices without hitting blocked pages.",
+  "pain_score": 19
+}
