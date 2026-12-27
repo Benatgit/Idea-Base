@@ -1,0 +1,16 @@
+{
+  "id": "hn-51071910",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51071910",
+  "collected": "2026-12-27",
+  "category": "writer community",
+  "problem": "The writer needs a good place to share an in-progress sci-fi/fantasy draft to get useful feedback.",
+  "solutions": [
+    "Join or form a local writing group and share the draft in person with similarly staged writers.",
+    "Give the manuscript to trusted friends for candid critique rather than seeking anonymous feedback.",
+    "Use qualified alpha/beta readers via sci-fi/fantasy reader communities, optionally offering compensation or sharing sample chapters."
+  ],
+  "who": "novelists and aspiring sci-fi/fantasy authors",
+  "idea": "Create a curated alpha/beta reader matching platform for genre authors that verifies reader interests/stages and coordinates structured feedback for in-progress manuscripts.",
+  "pain_score": 108
+}

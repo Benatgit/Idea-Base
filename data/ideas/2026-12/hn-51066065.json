@@ -1,0 +1,16 @@
+{
+  "id": "hn-51066065",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51066065",
+  "collected": "2026-12-27",
+  "category": "policy",
+  "problem": "People are concerned governments and societies are not preparing for potential mass unemployment from AI and are debating whether waiting is a rational strategy.",
+  "solutions": [
+    "Gradually transition to a UBI-based economy as AI displaces work.",
+    "Rely on the historical pattern of technology reshaping jobs and maintaining employment growth rather than expecting an immediate apocalypse.",
+    "Retrain workers, though it's unclear which specific roles would absorb displaced workers."
+  ],
+  "who": "government planners and the general public",
+  "idea": "Create an AI displacement readiness program that combines early labor-market monitoring with targeted retraining pathways and an automatic UBI trigger for regions facing rapid job loss.",
+  "pain_score": 142
+}

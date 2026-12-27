@@ -1,0 +1,16 @@
+{
+  "id": "hn-51067587",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51067587",
+  "collected": "2026-12-27",
+  "category": "career development",
+  "problem": "People are looking for guidance on what real skills to develop and improve over the coming year, including both technical and non-technical areas.",
+  "solutions": [
+    "Choose a few specific goals for technical and non-technical skills and build projects or experiments around them.",
+    "Use supportive interventions (e.g., therapy) to improve work dynamics like pressure vs. play and collaboration.",
+    "Practice transferable capabilities such as focus, confidence in verifying LLM-generated code, and resisting unproductive conversation traps."
+  ],
+  "who": "individuals aiming to improve their skills year over year",
+  "idea": "A goal-setting and coaching platform that helps users pick a balanced skill roadmap (technical + non-technical) and provides weekly project plans, checkpoints, and resources to track progress.",
+  "pain_score": 186
+}

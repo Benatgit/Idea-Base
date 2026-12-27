@@ -1,0 +1,16 @@
+{
+  "id": "hn-51070800",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51070800",
+  "collected": "2026-12-27",
+  "category": "job search",
+  "problem": "A developer who lives in a non-tech area has been applying to remote jobs for months without responses and needs an effective strategy to get hired.",
+  "solutions": [
+    "Keep applying broadly despite the current job market conditions.",
+    "Use job search platforms like hiring.cafe that have produced interviews.",
+    "Consider relocating or leveraging existing connections, including looking for roles in places where their network is (e.g., another country)."
+  ],
+  "who": "unemployed developers seeking remote work",
+  "idea": "A service that combines tailored remote-job outreach (resume/portfolio tailoring and automated application management) with referral-style matchmaking to increase interview rates from scratch.",
+  "pain_score": 21
+}

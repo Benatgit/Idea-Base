@@ -1,0 +1,16 @@
+{
+  "id": "hn-51062092",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51062092",
+  "collected": "2026-12-27",
+  "category": "education",
+  "problem": "A parent wants to use AI tools to help a kid study high school math by scanning materials, organizing knowledge, and generating practice exams but needs guidance on how to start safely and effectively.",
+  "solutions": [
+    "Use AI to generate practice tests but verify for mistakes and ensure the student also does enough offline work so they don’t just skim solutions.",
+    "Scan the curriculum and build structured interactive learning games from the same material format to avoid divergence from unrelated online tutorials.",
+    "Rely on quality existing math videos/shorts while filtering out low-quality or distracting AI content."
+  ],
+  "who": "parents tutoring high school students",
+  "idea": "A study assistant for parents that ingests scanned textbooks/exams, generates step-by-step practice problems at multiple difficulty levels with self-check explanations, and flags AI errors while prompting regular offline practice.",
+  "pain_score": 12
+}

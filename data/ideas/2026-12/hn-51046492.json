@@ -1,0 +1,16 @@
+{
+  "id": "hn-51046492",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51046492",
+  "collected": "2026-12-27",
+  "category": "career",
+  "problem": "A senior engineer transitioning domains feels unprepared for staff-level interviews and worries that preparation will take an excessive amount of time with non-standard formats.",
+  "solutions": [
+    "Practice showing your knowledge on calls rather than trying to memorize large amounts of facts",
+    "Lean into system design, pair programming, and live debugging practice instead of only grinding LeetCode",
+    "Accept that interviews involve randomness and focus on preparing enough to demonstrate collaboration and thinking"
+  ],
+  "who": "senior engineers preparing for staff-level interviews, especially when switching domains",
+  "idea": "An interview prep coaching platform that generates role- and domain-specific study plans and mock system-design/pair-debug sessions tailored to staff-level hiring formats.",
+  "pain_score": 21
+}

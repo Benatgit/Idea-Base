@@ -1,0 +1,16 @@
+{
+  "id": "hn-51062079",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51062079",
+  "collected": "2026-12-27",
+  "category": "cybersecurity",
+  "problem": "Teams want an effective way to find and verify real security vulnerabilities in their production codebases and infrastructure when other AI tools fail to detect specific issues.",
+  "solutions": [
+    "Run automated vulnerability discovery/self-pentest workflows regularly (e.g., using tools like shannon).",
+    "Use version-to-CVE scanning tools such as Trivy, Grype, or CyberSighter instead of spending tokens on deeper model-driven analysis.",
+    "Use additional model options for security testing (e.g., ablated/uncensored models) while assessing trust and privacy."
+  ],
+  "who": "software teams and developers responsible for securing production systems",
+  "idea": "An automated “AI security test” service that repeatedly self-pentests codebases using multiple models and tools, then generates a prioritized patch plan with reproducible evidence.",
+  "pain_score": 44
+}

@@ -1,0 +1,15 @@
+{
+  "id": "hn-51073523",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51073523",
+  "collected": "2026-12-27",
+  "category": "product design",
+  "problem": "An AI product builder struggles to decide which features to not build and where to stop adding capabilities despite the ease of generating them.",
+  "solutions": [
+    "Talk to the actual users and use real demand as the main filter for what to build.",
+    "Generate only what’s needed by validating whether users will use each feature before committing."
+  ],
+  "who": "solo AI product builders",
+  "idea": "A feature prioritization and validation service that scores ideas by expected user demand, effort, and impact, using interviews and lightweight experiments to determine what to exclude.",
+  "pain_score": 11
+}

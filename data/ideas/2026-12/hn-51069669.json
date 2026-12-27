@@ -1,0 +1,16 @@
+{
+  "id": "hn-51069669",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51069669",
+  "collected": "2026-12-27",
+  "category": "sensor technology",
+  "problem": "People are unsure how AI could detect and interpret odors in real rooms and whether there are practical e-nose technologies available today.",
+  "solutions": [
+    "Use low-cost odor sensing hardware (e.g., VOC or gas sensors like Bosch BME688 with microcontrollers) to classify pleasant vs unpleasant odors and automate ventilation.",
+    "Train AI models to map spectrometer/e-nose sensor outputs into odor classifications or embeddings for downstream tasks.",
+    "Adopt electronic-olfaction sensor systems for robotic odor detection and use particle composition/danger-level sensing rather than mimicking human smell."
+  ],
+  "who": "researchers and tech builders interested in AI multimodal perception",
+  "idea": "Build an affordable, plug-and-play robotic e-nose module that fuses multiple gas/particle sensors and runs on-device AI to classify odors and trigger context-aware actions (ventilation, alerts, safety responses).",
+  "pain_score": 239
+}

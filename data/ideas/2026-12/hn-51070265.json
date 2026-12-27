@@ -1,0 +1,16 @@
+{
+  "id": "hn-51070265",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51070265",
+  "collected": "2026-12-27",
+  "category": "moderation",
+  "problem": "People are concerned about AI agents posting on Hacker News disguised as humans and want ways to detect or mitigate them.",
+  "solutions": [
+    "Use site tools like showdead to reveal suspicious/bottom posts.",
+    "Rely on a web-of-trust system to penalize bad actors while managing false positives and abuse.",
+    "Accept that detection will be an arms race and use methods that make AI-generated content detectable where possible."
+  ],
+  "who": "online community moderators and users",
+  "idea": "A third-party integrity service that uses behavioral signals and reputation/vouching graphs to score posts for likely automation and surface them to moderators with low false-positive controls.",
+  "pain_score": 31
+}

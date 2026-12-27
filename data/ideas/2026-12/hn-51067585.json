@@ -1,0 +1,16 @@
+{
+  "id": "hn-51067585",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51067585",
+  "collected": "2026-12-27",
+  "category": "home improvement",
+  "problem": "People are unsure whether buying a 3D printer is worth the time and money, especially for a child, and what they can realistically use it for.",
+  "solutions": [
+    "Treat it as a practical tool and use it for functional needs like replacing parts or making custom fixtures.",
+    "Start with simple design workflows (e.g., TinkerCAD) and print safe, durable materials like PETG in a ventilated area.",
+    "Use reliable printer ecosystems/brands (e.g., Prusa or Bambu Labs) and download ready designs from sites like Thingiverse or MakerWorld."
+  ],
+  "who": "hobbyists and families considering a 3D printer",
+  "idea": "A guided 3D-printer starter service that recommends printers/materials and provides kid-friendly, high-utility project templates with step-by-step design or download instructions.",
+  "pain_score": 272
+}

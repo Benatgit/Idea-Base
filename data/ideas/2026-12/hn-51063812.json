@@ -1,0 +1,16 @@
+{
+  "id": "hn-51063812",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51063812",
+  "collected": "2026-12-27",
+  "category": "startup strategy",
+  "problem": "Solo hackers struggle to build sustainable businesses in the AI era because it’s easier to create software but harder to get users to pay and to differentiate from AI-replicable products.",
+  "solutions": [
+    "Build with data advantage or network effects rather than pure software features.",
+    "Focus on value that AI can’t easily replicate and add proprietary systems or production harnesses.",
+    "Treat marketing/outreach as the main grind and invest heavily in reaching end users."
+  ],
+  "who": "solo hackers and small solo developers",
+  "idea": "A service that helps solo founders identify defensible niches (data/network effects) and run continuous outbound+retention campaigns for AI-era products, with differentiators that are hard to replicate.",
+  "pain_score": 884
+}

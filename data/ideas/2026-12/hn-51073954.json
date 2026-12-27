@@ -1,0 +1,16 @@
+{
+  "id": "hn-51073954",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51073954",
+  "collected": "2026-12-27",
+  "category": "software discovery",
+  "problem": "Someone wants a reliable list of software projects that are made entirely without AI help and is struggling to find one.",
+  "solutions": [
+    "Use curated lists such as Codeberg’s AI-free FOSS alternatives or other index sites to search for AI-free projects.",
+    "Find and verify projects manually via repositories to check for AI-related files or commits (e.g., AGENTS.md, LLM commits).",
+    "Start or use community-maintained lists specifically focused on AI-free software."
+  ],
+  "who": "users looking for AI-free software",
+  "idea": "Create a public “AI-free software index” that uses a transparent verification checklist (repo signals, authorship statements, and release provenance) to rank apps by likelihood of being created without AI assistance.",
+  "pain_score": 176
+}
