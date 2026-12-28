@@ -1,0 +1,16 @@
+{
+  "id": "hn-51082263",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51082263",
+  "collected": "2026-12-28",
+  "category": "account access",
+  "problem": "A user’s HN account appears to be flagged and they can’t get a response from moderators, risking loss of the account without knowing the cause.",
+  "solutions": [
+    "Email hn@ycombinator.com to request clarification",
+    "Check whether the posts were filtered due to self-promotion or repeated submissions and adjust future submissions accordingly",
+    "Review recent submissions/links that may have triggered manual or automatic filters"
+  ],
+  "who": "Hacker News users whose accounts get flagged or filtered",
+  "idea": "An automated account-status dashboard plus a clear, user-friendly “why you were flagged” report with one-click appeal/escalation to moderators.",
+  "pain_score": 16
+}

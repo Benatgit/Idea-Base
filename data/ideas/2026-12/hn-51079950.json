@@ -1,0 +1,16 @@
+{
+  "id": "hn-51079950",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51079950",
+  "collected": "2026-12-28",
+  "category": "marketing",
+  "problem": "A developer can’t effectively reach privacy-conscious families to market a locally running family AI assistant.",
+  "solutions": [
+    "Create SEO-focused helpful content targeting privacy needs on a blog/Substack and share it in relevant communities like Reddit and Facebook.",
+    "Promote using conventional privacy-aligned channels (e.g., billboards or other non-tracking-heavy advertising) rather than tracking-centric social platforms.",
+    "Learn from research and prioritize shipping a working product rather than overbuilding; deliver existing solutions that users already have made more private."
+  ],
+  "who": "developers and small product makers marketing to privacy-conscious families",
+  "idea": "Offer a lead-generation service that places privacy education content and community guides in privacy-focused channels (SEO + partnerships + newsletters) to attract families without relying on follower-based social media.",
+  "pain_score": 16
+}

@@ -1,0 +1,16 @@
+{
+  "id": "hn-51083345",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51083345",
+  "collected": "2026-12-28",
+  "category": "burnout",
+  "problem": "Software developers feel burnt out because AI-driven speed and constant “shipping” disrupt natural workflows, relationships, and their sense of fulfillment.",
+  "solutions": [
+    "Reduce reliance on AI and take breaks from constant speed (e.g., do tasks without AI sometimes).",
+    "Set boundaries to disconnect and take time for rest or non-work hobbies.",
+    "Create a personal safe space for slow, creative projects and temporarily park other ideas."
+  ],
+  "who": "software developers and remote workers",
+  "idea": "An AI-assisted workflow tool that enforces “paced work” (timeboxing, focus sessions, and rate limits) while encouraging reflection and reducing dopamine-driven overwork.",
+  "pain_score": 3633
+}

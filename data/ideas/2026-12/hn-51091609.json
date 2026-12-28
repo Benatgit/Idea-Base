@@ -1,0 +1,16 @@
+{
+  "id": "hn-51091609",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51091609",
+  "collected": "2026-12-28",
+  "category": "migration",
+  "problem": "An organization wants to move away from Microsoft but needs to know which Microsoft products are hardest and riskiest to replace.",
+  "solutions": [
+    "Define the organization’s core business needs first, then map them to alternative vendors’ solutions even if implementations differ.",
+    "Consider that Excel is difficult to replace and evaluate whether similar alternatives meet requirements.",
+    "Assess economic rationale and migration budget, unacceptable operational risks, stakeholder buy-in, and customer tolerance for disruption."
+  ],
+  "who": "organizations planning to transition away from Microsoft",
+  "idea": "A decision-support platform that inventories current Microsoft usage, translates features into business requirements, ranks replacement options by risk/cost, and generates a migration plan by product dependency.",
+  "pain_score": 16
+}

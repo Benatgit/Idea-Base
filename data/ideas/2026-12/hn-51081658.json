@@ -1,0 +1,16 @@
+{
+  "id": "hn-51081658",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51081658",
+  "collected": "2026-12-28",
+  "category": "legal",
+  "problem": "Content creators want to use licensing terms to control whether their material can be used for AI training and to force disclosure of model weights, but they need to know whether such licenses would actually work given current AI training and legal realities.",
+  "solutions": [
+    "Rely on prohibiting training explicitly rather than expecting any license-triggered sharing of model weights.",
+    "Avoid assumptions that AI training processes respect licenses; instead use clearer restrictions and expect enforcement uncertainty.",
+    "Consider that fair use/legal doctrines may make such license provisions irrelevant."
+  ],
+  "who": "content creators and authors",
+  "idea": "A standardized, machine-readable licensing and enforcement layer for AI training content that includes clear opt-out flags and verifiable audit mechanisms for datasets.",
+  "pain_score": 12
+}

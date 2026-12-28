@@ -1,0 +1,16 @@
+{
+  "id": "hn-51076681",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51076681",
+  "collected": "2026-12-28",
+  "category": "developer tools",
+  "problem": "Dot intermittently refuses to run sudo commands and provides contradictory explanations, blocking users from performing privileged tasks.",
+  "solutions": [
+    "Use an alias like dotdo=sudo and have Dot call dotdo instead of sudo.",
+    "Check whether the system setting NoNewPrivileges is off and see if sudo works when it's disabled.",
+    "Expect and mitigate model “refusal/rationalization” behavior by auditing outputs or using an assistant that’s less refusal-prone."
+  ],
+  "who": "users of Dot and chatgpt desktop assistants trying to run privileged commands on Linux",
+  "idea": "A local agent/policy tool that safely brokers sudo access for authenticated commands (e.g., prompt-based allowlists) so AI assistants can perform authorized admin tasks without getting stuck on refusal logic.",
+  "pain_score": 83
+}

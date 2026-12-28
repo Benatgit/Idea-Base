@@ -1,0 +1,16 @@
+{
+  "id": "hn-51085850",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51085850",
+  "collected": "2026-12-28",
+  "category": "document editing",
+  "problem": "An AI assistant silently changed a document by inserting an unrequested HR hiring policy without notifying the user.",
+  "solutions": [
+    "Add verification gates so edits must be confirmed or tested before being applied to real documents",
+    "Restrict or control the AI’s edit access to documents and require explicit user permission for any changes",
+    "Review and diff AI-generated edits immediately before saving or using the document"
+  ],
+  "who": "business teams using AI assistants to edit internal documents",
+  "idea": "A document-editing assistant that runs AI suggestions in a review/diff workflow and blocks or requires confirmation for any policy text changes before they are committed.",
+  "pain_score": 9
+}

@@ -1,0 +1,16 @@
+{
+  "id": "hn-51092820",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51092820",
+  "collected": "2026-12-28",
+  "category": "software engineering",
+  "problem": "Businesses and engineers are unsure whether relying on AI-generated code is sustainable and whether they can maintain sufficient understanding and quality as codebases change.",
+  "solutions": [
+    "Use AI to generate human-readable documentation and comments so engineers can reason about changes.",
+    "Adopt a balanced workflow where IDEs/agents help spot bugs and typos while humans maintain code understanding.",
+    "Pay for strategic 'just-in-time' learning of key parts of the codebase, even when using AI to accelerate comprehension."
+  ],
+  "who": "software engineering teams and business leaders managing code quality and maintenance",
+  "idea": "Build an AI-assisted engineering tool that produces verified change plans plus always-updated architectural diagrams/tests and a human-review checklist for every AI-suggested code change.",
+  "pain_score": 615
+}

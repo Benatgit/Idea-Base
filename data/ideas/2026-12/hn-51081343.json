@@ -1,0 +1,16 @@
+{
+  "id": "hn-51081343",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51081343",
+  "collected": "2026-12-28",
+  "category": "project management",
+  "problem": "People struggle to organize and keep track of dozens to hundreds of Git repositories and remember what each project was for.",
+  "solutions": [
+    "Start new projects in a 'Scrap' folder and only promote them once they show meaningful progress.",
+    "Use a monorepo and structure packages in a two-level hierarchy like <product>/<area>, with folders for deprecated or paused packages.",
+    "Consolidate infrequently used repos into a monorepo so fewer repositories need ongoing maintenance."
+  ],
+  "who": "developers with many side projects or ADHD-prone inventors",
+  "idea": "Build a personal repo management tool that automatically categorizes repositories (active/paused/deprecated), captures short project summaries/metadata, and generates searchable dashboards or tags to quickly recall what each repo is for.",
+  "pain_score": 10
+}

@@ -1,0 +1,15 @@
+{
+  "id": "hn-51081228",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51081228",
+  "collected": "2026-12-28",
+  "category": "labor",
+  "problem": "Tech workers have difficulty forming strong unions, and people want to understand why the industry has been so effective at preventing collective bargaining power.",
+  "solutions": [
+    "Support existing tech worker coalitions and organizing groups (e.g., Tech Workers Coalition, UTAW, Tech Solidarity).",
+    "Use remote-work aware collective action strategies since normal strikes are harder in a globally distributed industry."
+  ],
+  "who": "tech workers and advocates for organized labor",
+  "idea": "Create a tech-focused worker organizing platform that connects employees across companies/countries, provides legal and negotiation guidance, and coordinates collective bargaining efforts remotely.",
+  "pain_score": 221
+}
