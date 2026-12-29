@@ -1,0 +1,16 @@
+{
+  "id": "hn-51105589",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51105589",
+  "collected": "2026-12-29",
+  "category": "llm optimization",
+  "problem": "People are unsure whether compacting model context earlier than full context provides any benefit or how it affects performance and accuracy.",
+  "solutions": [
+    "Rely on harnesses' auto-compaction based on context limits and time limits",
+    "Use custom context compaction rules per project rather than a single fixed truncation strategy",
+    "Avoid compaction when possible and verify results more thoroughly because compaction can lose nuance"
+  ],
+  "who": "developers building or operating LLM-powered applications",
+  "idea": "A context-management service or library that dynamically decides when and how to compact (summarize vs truncate vs selective retention) based on task type and measured impact on accuracy.",
+  "pain_score": 15
+}

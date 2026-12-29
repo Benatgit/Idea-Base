@@ -1,0 +1,16 @@
+{
+  "id": "hn-51096438",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51096438",
+  "collected": "2026-12-29",
+  "category": "content discovery",
+  "problem": "Finding readable, high-quality programming books online has become difficult because AI-generated or low-value content is being pushed, resulting in unreadable prose.",
+  "solutions": [
+    "Ask an AI assistant/agent to avoid AI-writing tells by prompting it to detect and remove signs like signposting and other patterns of generated text",
+    "Provide the agent with samples of your preferred human writing style so it can match the voice",
+    "Use tools/skills that simplify language (e.g., STE-style simplification) and iteratively refine prompts based on sample outputs"
+  ],
+  "who": "programming readers and small buyers searching for quality technical books",
+  "idea": "A content-quality filtering and rewriting service that detects 'neuralese' patterns and either filters out low-quality AI-written books or produces a human-like edit that improves flow and readability.",
+  "pain_score": 10
+}

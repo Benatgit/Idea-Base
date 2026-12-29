@@ -1,0 +1,16 @@
+{
+  "id": "hn-51095705",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51095705",
+  "collected": "2026-12-29",
+  "category": "software development",
+  "problem": "People are struggling to understand and trust the real impact of AI on software development careers and long-term maintainability, with fears that using LLMs may reduce developers to low-value dependents of corporate models.",
+  "solutions": [
+    "Evaluate how LLM-generated software will be maintained before adopting it",
+    "Use better engineering practices to ensure systems remain understandable and maintainable",
+    "Be cautious about reliance on proprietary LLMs and ownership of downstream tooling"
+  ],
+  "who": "software developers and teams using AI/LLMs",
+  "idea": "Provide an AI software governance and maintainability audit service (or tool) that analyzes LLM-generated codebases for maintainability, ownership risk, and long-term support requirements.",
+  "pain_score": 18
+}

@@ -1,0 +1,16 @@
+{
+  "id": "hn-51097276",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51097276",
+  "collected": "2026-12-29",
+  "category": "website management",
+  "problem": "A conservation nonprofit needs a simpler, more secure way for non-technical staff to publish blog posts without dealing with WordPress maintenance or editing HTML/CSS directly.",
+  "solutions": [
+    "Keep using WordPress but secure it properly and restrict file/theme/plugin editing for non-technical users.",
+    "Use a static setup with a lightweight CMS/editor (e.g., Surreal CMS) that lets users create posts via a browser and publishes to static HTML via SFTP/S3/WebDAV.",
+    "Use a static site generator backed by a CMS workflow like GitHub Pages (optionally with a simple UI such as Nash) so staff can publish with minimal technical effort."
+  ],
+  "who": "non-technical nonprofit staff and small site maintainers",
+  "idea": "Provide an easy browser-based CMS for static sites that uses templates and generates the blog index automatically, so teams can write in a simple editor and publish securely without learning HTML/CSS.",
+  "pain_score": 31
+}

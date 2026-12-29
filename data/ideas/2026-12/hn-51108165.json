@@ -1,0 +1,16 @@
+{
+  "id": "hn-51108165",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51108165",
+  "collected": "2026-12-29",
+  "category": "future of work",
+  "problem": "People are unsure whether accelerating AI will eliminate most human jobs and what the resulting social and economic impact will be.",
+  "solutions": [
+    "Treat AI adoption like normal technology that slowly restructures work rather than predicting takeover.",
+    "Reframe human value as beyond employment and focus on social and personal fulfillment.",
+    "Consider economic second-order effects like reduced consumer spending and explore policy/market adjustments."
+  ],
+  "who": "general public and tech workers",
+  "idea": "A public policy and career-transition platform that forecasts AI job risk by role and provides reskilling, income-support planning, and community resources.",
+  "pain_score": 195
+}

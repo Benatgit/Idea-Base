@@ -1,0 +1,16 @@
+{
+  "id": "hn-51080572",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51080572",
+  "collected": "2026-12-29",
+  "category": "career",
+  "problem": "An aspiring AI deployment engineer is unsure how much to relearn coding/DSA and what interview skills are actually required.",
+  "solutions": [
+    "Emphasize customer-facing skills like discovery and stakeholder management during preparation.",
+    "Focus technical prep on real-world AI deployment tasks such as messy data cleaning, SSO/integration, and working with LLM APIs/harnesses rather than heavy DSA.",
+    "Learn how to use a coding agent first."
+  ],
+  "who": "job seekers applying for AI deployment engineering roles",
+  "idea": "Create an interview-prep program that maps AI deployment job requirements to hands-on practice projects (data cleanup, SSO integration, LLM API workflows) plus structured guidance for customer-facing scenarios.",
+  "pain_score": 8
+}

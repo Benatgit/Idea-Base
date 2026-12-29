@@ -1,0 +1,16 @@
+{
+  "id": "hn-51095093",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51095093",
+  "collected": "2026-12-29",
+  "category": "tools",
+  "problem": "People want help improving their AI prompting workflow, including reducing unwanted or overly verbose responses.",
+  "solutions": [
+    "Use the LLM to refine your prompt by asking how to improve it.",
+    "Structure your instructions clearly before prompting to get better results.",
+    "Use specialized skills or tools to suppress unwanted/superfluous output."
+  ],
+  "who": "AI learners and prompt users",
+  "idea": "A prompting assistant that iteratively rewrites prompts to reduce verbosity and irrelevant text based on user goals and past outputs.",
+  "pain_score": 12
+}

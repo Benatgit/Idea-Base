@@ -1,0 +1,16 @@
+{
+  "id": "hn-51107971",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51107971",
+  "collected": "2026-12-29",
+  "category": "security",
+  "problem": "Hacker News users are debating whether the site should implement multifactor authentication to address account takeover security risks.",
+  "solutions": [
+    "Add optional MFA for Hacker News accounts.",
+    "Use modern MFA methods like passkeys instead of SMS.",
+    "Adopt MFA for higher-risk actions or certain account tiers."
+  ],
+  "who": "Hacker News users and site administrators",
+  "idea": "Offer an optional, easy-to-enable MFA/passkey setup for HN accounts with clear guidance and security benefits.",
+  "pain_score": 18
+}

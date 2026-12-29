@@ -1,0 +1,16 @@
+{
+  "id": "hn-51101377",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51101377",
+  "collected": "2026-12-29",
+  "category": "tools",
+  "problem": "A developer is concerned they are relying too heavily on Claude Code and wants reliable alternatives and a new coding-project setup with robust model/harness options.",
+  "solutions": [
+    "Build or adopt a multi-provider setup to avoid a single point of failure when models become unpredictable.",
+    "Try other harness/model providers (e.g., OpenRouter, agy, codex, pi) and mix models (Claude and OpenAI) within one project.",
+    "Use local-deployable model options via aggregators like DeepInfra and/or choose a harness like Antigravity or T3."
+  ],
+  "who": "developers and teams using LLM coding assistants for ongoing work",
+  "idea": "Create a plug-and-play multi-model coding assistant platform that abstracts harnesses, supports quick provider switching, and continuously audits model/harness reliability for the user's workflows.",
+  "pain_score": 46
+}

@@ -1,0 +1,16 @@
+{
+  "id": "hn-51095831",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51095831",
+  "collected": "2026-12-29",
+  "category": "billing",
+  "problem": "Users are getting blocked by AI “guardrails” unexpectedly or are not receiving the service they expected, leading them to consider refunds or chargebacks.",
+  "solutions": [
+    "Cancel the subscription if the service isn’t meeting expectations",
+    "Request a refund or pro-rata refund first",
+    "Dispute via chargeback if terms of service or consumer law were violated"
+  ],
+  "who": "AI service subscribers and small project developers",
+  "idea": "Offer a “guardrail transparency + appeal” workflow that explains exactly why content was blocked and provides a path to review, refund, or adjust usage policies.",
+  "pain_score": 61
+}

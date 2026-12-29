@@ -1,0 +1,16 @@
+{
+  "id": "hn-51103857",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51103857",
+  "collected": "2026-12-29",
+  "category": "ai safety",
+  "problem": "People are questioning how to practically achieve reliable model alignment/safety using Asimov-style 3 laws, given conflicts, definitions, and non-deterministic behavior.",
+  "solutions": [
+    "Use Asimov’s added/errata-style laws (e.g., constraints on self-reproduction) alongside the main three.",
+    "Rely on the insight that guaranteed morality is impossible because of ambiguous conflicts and tradeoffs between humans.",
+    "Avoid strict law-following for LLMs; handle alignment as interpretation and risk management rather than deterministic rule enforcement."
+  ],
+  "who": "AI researchers and practitioners discussing alignment approaches",
+  "idea": "Build an alignment framework that converts high-level safety policies into verifiable, probabilistic risk controls with clear priority/override rules and measurable evaluation for ambiguous cases.",
+  "pain_score": 63
+}

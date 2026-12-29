@@ -1,0 +1,16 @@
+{
+  "id": "hn-51103021",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51103021",
+  "collected": "2026-12-29",
+  "category": "software development",
+  "problem": "Developers and companies are debating whether building “software factories” (autonomous LLM/agent-based development workflows) is actually beneficial or just adds overhead and risk compared with developers directly steering tools and using standard engineering practices.",
+  "solutions": [
+    "Use a factory/agent layer to automate specific repeatable steps like reproducing customer-reported bugs and shipping fixes while routing special cases to humans.",
+    "Adopt autonomous agents scheduled/triggered by events to improve consistent governance and standards across the organization.",
+    "Treat software factories as evolving toward controlled velocity with quality/CI/workflow bottlenecks actively managed rather than assuming maximum throughput is best."
+  ],
+  "who": "software developers and engineering leaders",
+  "idea": "Build an “agent governance” platform that wraps LLM agents with policy-driven guardrails, automated testing/CI, cost controls, and explainability so teams can safely gain factory-style speed without losing maintainability or developer oversight.",
+  "pain_score": 219
+}

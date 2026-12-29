@@ -1,0 +1,16 @@
+{
+  "id": "hn-51106688",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51106688",
+  "collected": "2026-12-29",
+  "category": "security cameras",
+  "problem": "Someone wants an outdoor-capable WiFi security camera that can handle hot, humid weather and be hackable for setup with tools like MCP.",
+  "solutions": [
+    "Use a Ubiquiti G6 Instant (or older G3/G4 Instant) for outdoor covered conditions.",
+    "Set up Frigate to hack on and manage the camera feed/AI features.",
+    "Prefer PoE (power over Ethernet) cameras instead of WiFi cameras for better reliability outdoors."
+  ],
+  "who": "homeowners and DIY security enthusiasts",
+  "idea": "Offer a rugged, weather-rated (hot/humid/exposed) PoE security camera kit with an open integration layer and turnkey support for DIY video analytics (e.g., Frigate-like pipelines) and APIs for tools such as MCP.",
+  "pain_score": 10
+}

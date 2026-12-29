@@ -1,0 +1,16 @@
+{
+  "id": "hn-51089923",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51089923",
+  "collected": "2026-12-29",
+  "category": "customer support",
+  "problem": "A major insurer’s website has been down for about a week, forcing customers to call to make payments and endure long hold times and an automated bot that directs them to the non-working site.",
+  "solutions": [
+    "Restore website access as quickly as possible and provide an alternate payment channel that works.",
+    "Update the automated phone bot to avoid directing customers to the down website.",
+    "Offer clear outage instructions and faster routing/priority support for bill-pay callers."
+  ],
+  "who": "insurance customers who need to make payments during the outage",
+  "idea": "A bill-pay outage assistant that provides working payment alternatives, real-time status, and routes callers to the fastest support path while ensuring IVR/bots never send users to down links.",
+  "pain_score": 19
+}
