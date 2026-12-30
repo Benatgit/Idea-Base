@@ -1,0 +1,16 @@
+{
+  "id": "hn-51105481",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51105481",
+  "collected": "2026-12-30",
+  "category": "security",
+  "problem": "Maintainers are seeing a sudden influx of low-credibility Codex-authored PRs that appear to be submitted without real human oversight, creating security and quality concerns for small open source projects.",
+  "solutions": [
+    "Add stricter contribution review and validation before merging PRs (e.g., require maintainers to scrutinize LLM-generated changes).",
+    "Use automated safeguards like signature/verification and tighter CI checks to catch suspicious behavior.",
+    "Rate-limit or audit new contributors and require additional proof before accepting large volumes of changes."
+  ],
+  "who": "open source maintainers",
+  "idea": "A contributor triage service that detects LLM/bot-like PR patterns, scores risk, and routes suspicious submissions to a more rigorous review workflow.",
+  "pain_score": 12
+}

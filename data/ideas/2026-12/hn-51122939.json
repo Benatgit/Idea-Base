@@ -1,0 +1,16 @@
+{
+  "id": "hn-51122939",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51122939",
+  "collected": "2026-12-30",
+  "category": "semiconductors",
+  "problem": "People are confused about why RAM is costly and scarce even when SoCs include memory, and how that affects pricing and availability.",
+  "solutions": [
+    "Clarify the difference between SRAM on the same die and DRAM in the same package, since they have different manufacturing constraints.",
+    "Use separate DRAM chiplets in the same package, which still depends on overall DRAM supply and packaging capacity.",
+    "Design to reduce DRAM requirements by using smaller on-die SRAM caches, trading area cost for memory demand."
+  ],
+  "who": "tech enthusiasts and product developers evaluating SoC pricing and memory supply",
+  "idea": "Create an explainer tool/service that maps SoC memory types (SRAM vs DRAM, same-die vs on-package) to their manufacturing bottlenecks and current market pricing drivers.",
+  "pain_score": 18
+}

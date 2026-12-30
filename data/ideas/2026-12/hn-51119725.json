@@ -1,0 +1,16 @@
+{
+  "id": "hn-51119725",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51119725",
+  "collected": "2026-12-30",
+  "category": "productivity",
+  "problem": "People feel their attention span has worsened, making it harder to focus on tasks and decreasing meaningful engagement in daily activities.",
+  "solutions": [
+    "Return to structured, attention-demanding hobbies and activities (e.g., reading, music, theater) to rebuild focus",
+    "Limit low-value or highly distracting inputs like phone scrolling and shallow content consumption",
+    "Reduce prompt/AI “wait cycles” and shift back to direct, uninterrupted work sessions"
+  ],
+  "who": "software developers and other tech-savvy professionals",
+  "idea": "An “attention recovery” tool that blocks distractions and schedules deep-work sessions while also managing or minimizing AI agent wait/prompt loops to keep users in flow.",
+  "pain_score": 106
+}

@@ -1,0 +1,16 @@
+{
+  "id": "hn-51114519",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51114519",
+  "collected": "2026-12-30",
+  "category": "self-improvement",
+  "problem": "People struggle to choose what to learn when there are endless topics available, leading them to spread too thin and not go deep enough to complete useful work.",
+  "solutions": [
+    "Limit the scope to a manageable path with a clear outcome, like learning a niche with practical applications rather than 'everything'.",
+    "Use a decision framework (e.g., “Refuse to Choose” concepts) to focus on one track at a time while treating other interests as optional.",
+    "Set time/daily limits and stick with an interest long enough to build depth instead of switching topics constantly."
+  ],
+  "who": "lifelong learners and programmers/tech readers who constantly find new topics",
+  "idea": "A learning planner app that helps users pick a single prioritized topic per time period, defines measurable depth goals, and enforces “stop-switching” time budgets while tracking progress.",
+  "pain_score": 45
+}

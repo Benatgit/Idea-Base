@@ -1,0 +1,16 @@
+{
+  "id": "hn-51098915",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51098915",
+  "collected": "2026-12-30",
+  "category": "product marketing",
+  "problem": "A developer has built many integrated apps but doesn’t know how to turn them into a viable business or get users without experience in project management and marketing.",
+  "solutions": [
+    "Stop building new features and take time away to assess what is worth building based on real user needs.",
+    "Focus on high-intent marketing by finding people who have the exact problem the platform solves and engaging with them using discussion and evidence.",
+    "Select one specific problem-focused product, start with existing contacts for feedback and early users, and build from validation."
+  ],
+  "who": "solo developers and indie builders with many unfinished or unvalidated products",
+  "idea": "A startup coaching and launch platform that helps solo devs pick one best use-case, craft messaging, identify high-intent audiences, and run a structured validation-to-launch plan for their apps.",
+  "pain_score": 47
+}

@@ -1,0 +1,16 @@
+{
+  "id": "hn-51115934",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51115934",
+  "collected": "2026-12-30",
+  "category": "robotics",
+  "problem": "People are unsure what needs to improve for household robotics to become widely available, including breakthroughs in capability, cost, privacy, and energy storage.",
+  "solutions": [
+    "Focus on breakthroughs that handle unpredictable real-world variables and reasoning",
+    "Improve battery/energy storage so robots can operate longer without being plugged in",
+    "Address deployment constraints tied to regional supply chains and scalability"
+  ],
+  "who": "tech investors and developers interested in consumer robotics",
+  "idea": "Build a home-robot platform that combines robust real-world perception/planning with long-life, swappable/fast-charging energy packs and configurable on-device privacy controls.",
+  "pain_score": 10
+}

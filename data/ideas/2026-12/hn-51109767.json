@@ -1,0 +1,16 @@
+{
+  "id": "hn-51109767",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51109767",
+  "collected": "2026-12-30",
+  "category": "books",
+  "problem": "People want short, information-dense books (not just textbooks) that maximize learning impact quickly.",
+  "solutions": [
+    "Read Oxford University Press’s “Very Short Introductions” series for pocket-sized, high-density topic primers.",
+    "Try classic concise but accessible works like “The C Programming Language” for thorough learning in a small page count.",
+    "Look for highly focused texts such as Charles Dodgson’s “Symbolic Logic” or other similarly structured compact references."
+  ],
+  "who": "readers and self-learners looking for efficient learning resources",
+  "idea": "Create a curated platform that ranks short, highly information-dense books by subject and provides page-count-to-learning-value summaries and recommendations.",
+  "pain_score": 1872
+}

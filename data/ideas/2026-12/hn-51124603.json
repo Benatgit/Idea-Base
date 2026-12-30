@@ -1,0 +1,16 @@
+{
+  "id": "hn-51124603",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51124603",
+  "collected": "2026-12-30",
+  "category": "information discovery",
+  "problem": "People are trying to find reliable, interesting RSS feeds to follow for news or topics they care about.",
+  "solutions": [
+    "Use curated RSS feeds like EFF.org Deeplinks.",
+    "Use a service like Scour to discover posts based on interests and follow the sources.",
+    "Search based on the kinds of topics you want to follow and share or compare feed lists."
+  ],
+  "who": "people looking for RSS feeds",
+  "idea": "A personalized RSS feed discovery app that takes user interests and automatically recommends and clusters the best feeds, exporting to OPML for use in any RSS reader.",
+  "pain_score": 12
+}

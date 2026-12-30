@@ -1,0 +1,16 @@
+{
+  "id": "hn-51115719",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51115719",
+  "collected": "2026-12-30",
+  "category": "app design",
+  "problem": "Users feel many paid apps become less user-centric over time, treating users as the product through intrusive tracking, spam, and poor performance or UX.",
+  "solutions": [
+    "Build or choose software that is fast, responsive, lightweight, respectful of system resources, and avoids trackers and attention-stealing.",
+    "Prefer companies and projects with governance/incentives aligned to delivering service quality rather than maximizing investor profits at user expense.",
+    "Support or use simple, clean, well-designed open-source or developer-focused tools that prioritize local control and UX."
+  ],
+  "who": "app users and independent software developers",
+  "idea": "Create a “user-first app” certification and directory that scores apps for privacy, performance, UX quality, lack of spam/trackers, and ongoing adherence to user-centric policies.",
+  "pain_score": 37
+}

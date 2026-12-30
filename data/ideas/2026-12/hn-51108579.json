@@ -1,0 +1,12 @@
+{
+  "id": "hn-51108579",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51108579",
+  "collected": "2026-12-30",
+  "category": "website availability",
+  "problem": "Archive.today is not loading and appears to have been down for days, preventing access to archived pages.",
+  "solutions": [],
+  "who": "people trying to use archive.today",
+  "idea": "Provide a mirrored, multi-backend archive service or status-aware proxy that automatically switches to healthy alternate endpoints when the primary backend is offline.",
+  "pain_score": 13
+}

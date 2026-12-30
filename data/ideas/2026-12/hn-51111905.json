@@ -1,0 +1,16 @@
+{
+  "id": "hn-51111905",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51111905",
+  "collected": "2026-12-30",
+  "category": "tools",
+  "problem": "People struggle to decide which GitHub project to trust and download when star counts differ greatly and issue activity varies.",
+  "solutions": [
+    "Review issue counts and the ratio of open to closed issues to gauge maintenance and maturity.",
+    "Assess the proposed architecture/algorithms and product quality instead of relying on stars.",
+    "Check whether the code actually does what you need rather than using social metrics."
+  ],
+  "who": "developers and engineers evaluating open-source projects",
+  "idea": "A GitHub-insights tool that ranks repositories by maintenance signals (open/closed issue velocity, responsiveness, recent activity) and explains the reasoning alongside star count.",
+  "pain_score": 16
+}

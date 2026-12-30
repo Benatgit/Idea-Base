@@ -1,0 +1,16 @@
+{
+  "id": "hn-51109643",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51109643",
+  "collected": "2026-12-30",
+  "category": "privacy",
+  "problem": "People are worried about AI products (especially Claude/Anthropic) and report privacy, surveillance, device scanning, and unauthorized data handling concerns alongside low-quality or repetitive discussion content.",
+  "solutions": [
+    "Use tools/dashboards that filter or summarize hacker news AI coverage to reduce overwhelm",
+    "Scrutinize AI software and verify whether privacy/security checks run on a device",
+    "Use alternative or uncensored model access options instead of the default assistant"
+  ],
+  "who": "AI users and developers concerned about privacy and security",
+  "idea": "Create an AI transparency and privacy auditing service that automatically tests popular AI apps for hidden device checks, data exfiltration behaviors, and policy compliance, then generates easy-to-share reports.",
+  "pain_score": 137
+}
