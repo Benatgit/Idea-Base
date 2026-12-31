@@ -1,0 +1,16 @@
+{
+  "id": "hn-51128050",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51128050",
+  "collected": "2026-12-31",
+  "category": "career advice",
+  "problem": "A CS junior is unsure which skills to learn to land a well-paying job that is as AI-proof as possible by 2028 and whether LeetCode is still necessary.",
+  "solutions": [
+    "Pick a focused niche (e.g., robotics/autonomous systems) and become an expert in that domain rather than aiming for an all-purpose AI-proof path.",
+    "Assume no job is fully AI-proof and prepare broadly for interviews using the kinds of questions interviewers actually ask.",
+    "LeetCode is not strictly a must; start by identifying what interviewers test and work backward from that."
+  ],
+  "who": "CS students and junior software developers",
+  "idea": "Create a guided career-path platform that recommends niche skill stacks (e.g., robotics/ML) and generates interview-prep plans based on target roles and company question patterns.",
+  "pain_score": 18
+}

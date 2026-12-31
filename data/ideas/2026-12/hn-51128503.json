@@ -1,0 +1,16 @@
+{
+  "id": "hn-51128503",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51128503",
+  "collected": "2026-12-31",
+  "category": "productivity",
+  "problem": "People want to share what practical personal tools they built with coding agents to solve real-life problems and how well those tools still work.",
+  "solutions": [
+    "Build an AI-enabled app to troubleshoot real-world equipment like vending machines when manuals or tech support are missing.",
+    "Create a wrapper/dispatcher tool that routes tasks to the right agent (e.g., fallback tools for web/browser work) to avoid blockers.",
+    "Use a per-project containerized wrapper to keep an agent running reliably and securely for repeatable personal workflows."
+  ],
+  "who": "developers and small tool builders using coding agents for personal use",
+  "idea": "A plug-and-play “agent toolbox” that lets users define reliable fallback workflows and guardrails, automatically routing tasks to the best available agent and persisting working environments.",
+  "pain_score": 19
+}

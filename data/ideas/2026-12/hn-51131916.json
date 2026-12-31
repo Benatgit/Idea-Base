@@ -1,0 +1,16 @@
+{
+  "id": "hn-51131916",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51131916",
+  "collected": "2026-12-31",
+  "category": "content moderation",
+  "problem": "A major site is banning real-person porn content, pushing users to find ways around moderation and share sexual content elsewhere.",
+  "solutions": [
+    "Report removed content and rely on platform moderation rather than reposting",
+    "Use or build alternative platforms or closed communities that comply with the new rules",
+    "Continue posting allowed 2D NSFW content instead of real-person material"
+  ],
+  "who": "people who post or consume real-person explicit pornography online",
+  "idea": "Create a compliance-focused adult content platform that hosts only allowed material (e.g., non-identifiable or 2D) with automated enforcement and clear reporting tools.",
+  "pain_score": 1626
+}

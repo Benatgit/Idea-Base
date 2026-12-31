@@ -1,0 +1,16 @@
+{
+  "id": "hn-51119526",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51119526",
+  "collected": "2026-12-31",
+  "category": "security",
+  "problem": "A user received a message indicating an Antigravity backend update requires restarting an agent server and is concerned this implies remote executable injection and hidden telemetry/phone-home behavior in a VSCode extension.",
+  "solutions": [
+    "Simplify the release process by publishing a new extension version for users to upgrade rather than requiring remote updates/restarts.",
+    "Open-source the Antigravity component and remove telemetry/phone-home features to increase trust.",
+    "Use immutable releases and minimize data collection to make the inference service as privacy-preserving as possible."
+  ],
+  "who": "developers using the Antigravity/ Gemini VSCode extension",
+  "idea": "Offer a transparent, open-source, privacy-first VSCode extension with signed immutable releases and clear update prompts that avoid any server-side remote code execution.",
+  "pain_score": 9
+}

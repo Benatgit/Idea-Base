@@ -1,0 +1,15 @@
+{
+  "id": "hn-51137781",
+  "source": "Hacker News",
+  "url": "https://news.ycombinator.com/item?id=51137781",
+  "collected": "2026-12-31",
+  "category": "workflow",
+  "problem": "Users find that Claude Code frequently waits for them to make unclear or hyper-specific decisions, limiting their ability to scale beyond a few agents.",
+  "solutions": [
+    "Ask Claude to explain what is waiting on the user, include relevant context, and provide recommendations",
+    "Get Claude to present a quick list of outstanding decisions the user needs to make"
+  ],
+  "who": "AI users trying to run multi-agent setups",
+  "idea": "A “human-in-the-loop queue” assistant that continuously summarizes pending user decisions, asks only the necessary questions with context, and provides pre-chosen recommendation options to unblock multi-agent execution.",
+  "pain_score": 13
+}
